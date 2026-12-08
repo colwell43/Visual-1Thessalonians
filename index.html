@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual 1 Thessalonians</title>
+<meta name="description" content="1 Thessalonians (World English Bible) with photographs and reflection questions.">
+<meta name="theme-color" content="#F7F8F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111517" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="1 Thessalonians">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: a book you read online. One reading column (~66ch) beside a sticky chapter guide; photos run the full column; reflection panels sit in the flow where the book put them. */
+  --paper: #F7F8F6;
+  --surface: #FFFFFF;
+  --ink: #15191C;
+  --muted: #5A646A;
+  --line: #D9DFDD;
+  --teal: #0F6B70;
+  --teal-soft: #E3EFEE;
+  --panel: #EDF1EF;
+  --mark: #FBE38E;
+  --mark-ink: #15191C;
+  --hl-green: #D4F3C8;
+  --hl-blue: #CDE5FA;
+  --band: rgba(9, 15, 17, 0.58);
+  --display: "Libre Franklin", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.1875rem;
+  --step-2: 1.5rem;
+  --step-3: 2rem;
+  --step-4: clamp(2.5rem, 6vw, 3.75rem);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #111517;
+    --surface: #171C1E;
+    --ink: #E5E9E7;
+    --muted: #9CA7AB;
+    --line: #2B3336;
+    --teal: #63BFC2;
+    --teal-soft: #17292B;
+    --panel: #1A2123;
+    --mark: #6B5A1F;
+    --mark-ink: #FFF6D6;
+    --hl-green: rgba(118, 196, 104, 0.34);
+    --hl-blue: rgba(104, 160, 232, 0.38);
+    --band: rgba(5, 8, 9, 0.62);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #111517;
+  --surface: #171C1E;
+  --ink: #E5E9E7;
+  --muted: #9CA7AB;
+  --line: #2B3336;
+  --teal: #63BFC2;
+  --teal-soft: #17292B;
+  --panel: #1A2123;
+  --mark: #6B5A1F;
+  --mark-ink: #FFF6D6;
+  --hl-green: rgba(118, 196, 104, 0.34);
+  --hl-blue: rgba(104, 160, 232, 0.38);
+  --band: rgba(5, 8, 9, 0.62);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: var(--step-1);
+  line-height: 1.65;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--teal); text-underline-offset: 0.18em; }
+button, input, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+h1, h2, h3, h4 { font-family: var(--display); text-wrap: balance; line-height: 1.2; margin: 0; }
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: sticky; top: 0; z-index: 20;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--display);
+}
+.topbar-inner {
+  max-width: 1180px; margin: 0 auto; padding: 10px 20px;
+  display: flex; align-items: center; gap: 14px;
+}
+.brand {
+  font-weight: 700; font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--ink); text-decoration: none; white-space: nowrap; margin-right: auto;
+}
+.brand span { color: var(--teal); }
+.navbtn {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: none; border: 1px solid transparent; border-radius: 6px;
+  padding: 6px 10px; font-size: var(--step--1); font-weight: 500; color: var(--ink);
+  text-decoration: none; cursor: pointer; white-space: nowrap;
+}
+.navbtn:hover { background: var(--teal-soft); }
+.navbtn[aria-current="page"] { border-color: var(--line); background: var(--surface); }
+.count {
+  font-variant-numeric: tabular-nums; font-size: 0.75rem; font-weight: 600;
+  background: var(--teal); color: var(--paper); border-radius: 999px; padding: 1px 7px; min-width: 1.6em; text-align: center;
+}
+.chapmenu { position: relative; }
+.chapmenu > summary { list-style: none; }
+.chapmenu > summary::-webkit-details-marker { display: none; }
+.chapmenu-panel {
+  position: absolute; right: 0; top: calc(100% + 8px);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.14);
+  padding: 14px; width: 300px;
+}
+.chapmenu-panel p { margin: 0 0 8px; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+.chapgrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.chapgrid a {
+  display: grid; place-items: center; aspect-ratio: 1; border-radius: 6px;
+  text-decoration: none; color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums;
+  border: 1px solid var(--line); font-size: 0.95rem;
+}
+.chapgrid a:hover { border-color: var(--teal); color: var(--teal); }
+.chapgrid a.done { background: var(--teal-soft); }
+.chapgrid a[aria-current="page"] { background: var(--teal); color: var(--paper); border-color: var(--teal); }
+
+.searchbar { border-top: 1px solid var(--line); }
+.searchbar[hidden] { display: none; }
+.searchbar-inner { max-width: 1180px; margin: 0 auto; padding: 12px 20px 16px; }
+.searchbar input {
+  width: 100%; padding: 10px 14px; border-radius: 6px; border: 1px solid var(--line);
+  background: var(--surface); font-family: var(--display); font-size: 1rem;
+}
+.results { list-style: none; margin: 10px 0 0; padding: 0; max-height: 55vh; overflow-y: auto; }
+.results li + li { border-top: 1px solid var(--line); }
+.results button {
+  display: block; width: 100%; text-align: left; background: none; border: 0; padding: 10px 4px; cursor: pointer;
+  font-family: var(--body); font-size: 1rem; line-height: 1.45;
+}
+.results button:hover { background: var(--teal-soft); }
+.results .ref { font-family: var(--display); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); display: block; }
+.results b { background: var(--mark); color: var(--mark-ink); font-weight: inherit; }
+.results-note { font-family: var(--display); font-size: var(--step--1); color: var(--muted); margin: 10px 0 0; }
+
+/* ---------- shared layout ---------- */
+main { min-height: 70vh; }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+.eyebrow { font-family: var(--display); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.24em; text-transform: uppercase; color: var(--teal); margin: 0 0 10px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--display); font-weight: 600; font-size: 0.95rem;
+  padding: 11px 18px; border-radius: 6px; text-decoration: none; cursor: pointer;
+  border: 1px solid var(--teal); background: var(--teal); color: var(--paper);
+}
+.btn.ghost { background: transparent; color: var(--teal); }
+.btn:hover { filter: brightness(1.08); }
+
+/* ---------- home ---------- */
+.cover {
+  display: grid; grid-template-columns: minmax(200px, 330px) 1fr; gap: clamp(28px, 5vw, 64px);
+  align-items: center; padding: clamp(32px, 6vw, 72px) 0 clamp(32px, 5vw, 56px);
+}
+.cover-img { border-radius: 4px; box-shadow: 0 18px 40px rgba(0,0,0,0.18); }
+.cover h1 { font-size: var(--step-4); letter-spacing: -0.02em; font-weight: 700; }
+.cover .lede { font-size: var(--step-1); color: var(--muted); max-width: 34em; margin: 14px 0 22px; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0 0 26px; padding: 0; list-style: none; font-family: var(--display); font-size: var(--step--1); color: var(--muted); }
+.stats strong { color: var(--ink); font-variant-numeric: tabular-nums; font-size: 1.05rem; margin-right: 4px; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.progress-line { font-family: var(--display); font-size: var(--step--1); color: var(--muted); margin: 16px 0 0; }
+
+.welcome {
+  display: grid; grid-template-columns: 1fr minmax(240px, 380px); gap: clamp(28px, 5vw, 64px);
+  padding: clamp(32px, 5vw, 56px) 0; border-top: 1px solid var(--line);
+}
+.welcome h2 { font-size: var(--step-3); margin-bottom: 14px; }
+.welcome p { margin: 0 0 1em; max-width: 36em; }
+.strips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; align-self: start; }
+.strips img { width: 100%; aspect-ratio: 143 / 374; object-fit: cover; border-radius: 3px; }
+
+.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+.section-head h2 { font-size: var(--step-3); }
+.section-head p { margin: 0; font-family: var(--display); font-size: var(--step--1); color: var(--muted); }
+.chapters { padding: clamp(32px, 5vw, 56px) 0; border-top: 1px solid var(--line); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 18px; }
+.card {
+  display: flex; flex-direction: column; text-decoration: none; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+  transition: border-color .15s, transform .15s;
+}
+.card:hover { border-color: var(--teal); transform: translateY(-2px); }
+.card-img { position: relative; aspect-ratio: 16 / 10; background: #222; overflow: hidden; }
+.card-img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.card-num {
+  position: absolute; left: 0; bottom: 0; padding: 6px 12px 4px; background: var(--band); color: #fff;
+  font-family: var(--display); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.3em;
+  display: flex; align-items: baseline; gap: 8px;
+}
+.card-num b { font-family: var(--body); font-weight: 400; font-size: 1.9rem; letter-spacing: 0; line-height: 1; }
+.card-body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+.card-body ul { list-style: none; margin: 0; padding: 0; font-family: var(--display); font-size: 0.85rem; line-height: 1.4; color: var(--muted); }
+.card-body li { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.card-body li:first-child { color: var(--ink); font-weight: 600; white-space: normal; }
+.card-meta { margin-top: auto; display: flex; gap: 8px; align-items: center; font-family: var(--display); font-size: 0.75rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pill { border-radius: 999px; padding: 2px 8px; border: 1px solid var(--line); }
+.pill.on { border-color: var(--teal); color: var(--teal); background: var(--teal-soft); }
+
+.feature { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; padding: 0 0 clamp(32px, 5vw, 56px); }
+.feature a.tile {
+  display: block; padding: 22px 24px; border-radius: 8px; text-decoration: none; color: var(--ink);
+  border: 1px solid var(--line); background: var(--panel);
+}
+.feature a.tile:hover { border-color: var(--teal); }
+.feature h3 { font-size: var(--step-2); margin-bottom: 6px; }
+.feature p { margin: 0; color: var(--muted); font-size: 1rem; }
+
+.about { padding: clamp(32px, 5vw, 56px) 0; border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr minmax(220px, 300px); gap: clamp(28px, 5vw, 64px); }
+.about h2 { font-size: var(--step-2); margin-bottom: 4px; }
+.about h3 { font-size: 1rem; font-weight: 600; color: var(--muted); margin-bottom: 16px; }
+.about p { margin: 0 0 0.8em; font-size: 1.05rem; max-width: 40em; }
+.about-imgs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; align-self: start; }
+.about-imgs img { width: 100%; aspect-ratio: 143 / 486; object-fit: cover; border-radius: 3px; }
+
+/* ---------- chapter ---------- */
+.hero { position: relative; margin: 24px 0 0; border-radius: 6px; overflow: hidden; background: #1d2326; }
+.hero img { width: 100%; max-height: min(64vh, 600px); object-fit: cover; }
+.band {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  background: var(--band); color: #fff;
+  padding: 14px clamp(18px, 3vw, 32px) 12px;
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 18px;
+}
+.band-title { display: flex; flex-direction: column; }
+.band .lk { font-family: var(--display); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.42em; }
+.band .num { font-family: var(--body); font-size: clamp(4rem, 11vw, 7rem); line-height: 0.82; font-weight: 400; }
+.band .meta { font-family: var(--display); font-size: 0.8rem; text-align: right; opacity: 0.92; line-height: 1.5; }
+
+.chapter-grid {
+  display: grid; grid-template-columns: 230px minmax(0, 700px); gap: clamp(28px, 5vw, 72px);
+  justify-content: center; padding: 36px 0 24px;
+}
+.guide { position: sticky; top: 76px; align-self: start; font-family: var(--display); font-size: 0.9rem; max-height: calc(100vh - 96px); overflow-y: auto; }
+.guide h2 { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+.guide ol { list-style: none; margin: 0 0 22px; padding: 0; border-left: 2px solid var(--line); }
+.guide li button {
+  display: block; width: 100%; text-align: left; background: none; border: 0; cursor: pointer;
+  padding: 5px 0 5px 12px; margin-left: -2px; border-left: 2px solid transparent; line-height: 1.35; color: var(--muted);
+}
+.guide li button:hover { color: var(--ink); }
+.guide li button.active { color: var(--ink); border-left-color: var(--teal); font-weight: 600; }
+.toggle { display: flex; align-items: center; gap: 10px; cursor: pointer; margin: 0 0 12px; color: var(--ink); }
+.toggle input { width: 18px; height: 18px; accent-color: var(--teal); }
+.guide .tally { color: var(--muted); font-variant-numeric: tabular-nums; margin: 0 0 12px; }
+.guide-mobile { display: none; }
+
+.reader h2 {
+  font-size: 1.3rem; font-weight: 700; margin: 2.2em 0 0.7em; scroll-margin-top: 90px;
+}
+.reader > :first-child { margin-top: 0; }
+.reader p { margin: 0 0 1em; max-width: 66ch; }
+.reader p, .reader .poem { scroll-margin-top: 90px; }
+sup.v {
+  font-family: var(--display); font-weight: 700; font-size: 0.6em; color: var(--teal);
+  line-height: 0; vertical-align: 0.6em; margin-right: 0.12em; font-variant-numeric: tabular-nums;
+}
+.poem { margin: 0 0 1.1em; padding-left: 1.6em; border-left: 2px solid var(--teal-soft); }
+.poem .l { display: block; padding-left: 1.2em; text-indent: -1.2em; }
+.photo { margin: 1.6em 0; }
+.photo img { width: 100%; border-radius: 4px; }
+.photo.portrait img { max-height: 760px; width: auto; max-width: 100%; margin: 0 auto; }
+
+.q {
+  background: var(--panel); border-left: 3px solid var(--teal); border-radius: 0 6px 6px 0;
+  padding: 18px 20px 16px; margin: 1.4em 0; font-family: var(--display); scroll-margin-top: 90px;
+}
+.q + .q { margin-top: -0.6em; }
+.q-num { font-family: var(--display); font-size: 0.78rem; font-weight: 700; color: var(--teal); letter-spacing: 0.06em; margin: 0 0 6px; font-variant-numeric: tabular-nums; }
+.q-text { font-size: 1rem; line-height: 1.5; margin: 0 0 12px; }
+.q-text b { color: var(--teal); font-family: var(--display); font-weight: 700; }
+.q textarea {
+  display: block; width: 100%; min-height: 96px; resize: vertical;
+  padding: 12px 14px; border-radius: 4px; border: 1px solid var(--line); background: var(--surface);
+  font-family: var(--body); font-size: 1.05rem; line-height: 1.55;
+}
+.q textarea:focus { border-color: var(--teal); outline: none; box-shadow: 0 0 0 3px var(--teal-soft); }
+.q-status { min-height: 1.2em; margin: 6px 0 0; font-size: 0.75rem; color: var(--muted); }
+
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 28px 0 56px; border-top: 1px solid var(--line); margin-top: 24px; }
+.pager a {
+  display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; color: var(--ink);
+  font-family: var(--display); background: var(--surface);
+}
+.pager a:hover { border-color: var(--teal); }
+.pager small { display: block; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.pager strong { font-size: 1.05rem; }
+.pager .next { text-align: right; grid-column: 2; }
+
+/* ---------- responses / discussion pages ---------- */
+.page { max-width: 820px; margin: 0 auto; padding: clamp(32px, 6vw, 64px) 20px 64px; }
+.page h1 { font-size: var(--step-3); margin-bottom: 10px; }
+.page .lede { color: var(--muted); margin: 0 0 24px; font-size: 1.05rem; }
+.toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 28px; }
+.toolbar .note { font-family: var(--display); font-size: var(--step--1); color: var(--muted); }
+.group { margin: 0 0 34px; }
+.group h2 { font-size: 1.15rem; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.group h2 a { font-size: 0.85rem; font-weight: 500; }
+.answer { margin: 0 0 20px; }
+.answer .q-num { margin-bottom: 2px; }
+.answer .q-text { margin-bottom: 8px; color: var(--muted); font-family: var(--display); font-size: 0.95rem; }
+.answer .text { white-space: pre-wrap; margin: 0; padding-left: 14px; border-left: 3px solid var(--teal); }
+.answer button.link { background: none; border: 0; padding: 0; color: var(--teal); cursor: pointer; font-family: var(--display); font-size: 0.85rem; text-decoration: underline; text-underline-offset: 0.18em; margin-top: 6px; }
+.empty { font-family: var(--display); color: var(--muted); padding: 22px; border: 1px dashed var(--line); border-radius: 8px; }
+.copybox { margin: 0 0 24px; }
+.copybox[hidden] { display: none; }
+.copybox textarea { width: 100%; min-height: 220px; padding: 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); font-family: var(--display); font-size: 0.9rem; }
+
+.types { list-style: none; counter-reset: t; padding: 0; margin: 0; display: grid; gap: 16px; }
+.types > li { counter-increment: t; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px 16px 64px; position: relative; }
+.types > li::before {
+  content: counter(t); position: absolute; left: 18px; top: 16px; width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--teal); color: var(--paper);
+  font-family: var(--display); font-weight: 700; font-size: 0.95rem;
+}
+.types h2 { font-size: 1.1rem; margin: 4px 0 8px; }
+.types h2 span { font-weight: 400; color: var(--muted); font-size: 0.9rem; }
+.types ol { margin: 0; padding-left: 1.3em; list-style: lower-alpha; font-size: 1.02rem; }
+.types ol li { margin: 0 0 6px; }
+
+/* ---------- opening prayer ---------- */
+.prayer { margin: 0 0 2em; padding: 16px 22px 16px 20px; max-width: 66ch; background: rgba(200, 150, 62, 0.11);
+  border-left: 4px solid #C8963E; border-radius: 0 8px 8px 0; }
+.reader .prayer p { margin: 0; max-width: none; }
+.reader .prayer .prayer-label { font-family: var(--display); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em;
+  text-transform: uppercase; color: #9A6B1E; margin: 0 0 6px; }
+.reader .prayer .prayer-text { font-style: italic; font-size: 1.06rem; line-height: 1.6; }
+:root[data-theme="dark"] .reader .prayer .prayer-label { color: #E2B866; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .reader .prayer .prayer-label { color: #E2B866; } }
+@media print { .prayer { background: none; } }
+
+/* ---------- master questions and summary ---------- */
+.mq-box { margin: 1.4em 0 1.6em; padding: 18px 20px 6px; border: 1px solid var(--line); border-top: 3px solid var(--teal); border-radius: 0 0 8px 8px; background: var(--panel); max-width: 40em; }
+.mq-box h3 { font-family: var(--display); font-size: 1.05rem; margin: 0 0 8px; color: var(--teal); letter-spacing: 0.02em; }
+.welcome .mq-box p, .mq-box p { margin: 0 0 12px; font-size: 0.97rem; font-family: var(--display); max-width: none; line-height: 1.5; }
+.mq-list { margin: 0 0 12px; padding: 0; list-style: none; }
+.mq-list li { margin: 0 0 10px; font-family: var(--display); font-size: 0.97rem; line-height: 1.5; }
+.mq-list b, .mq-q .q-text b, .sm-q b { color: var(--teal); font-weight: 700; letter-spacing: 0.04em; }
+.mq { margin: 2.4em 0 0.4em; padding-top: 1.2em; border-top: 2px solid var(--teal); }
+.mq-lead { font-family: var(--display); color: var(--muted); margin: 0 0 0.6em; }
+.mq-q textarea { min-height: 120px; }
+.summary-card { border-color: var(--teal); background: var(--panel); }
+.summary-card .card-num, .deeper-card .card-num { padding: 9px 12px 7px; font-size: 0.72rem; letter-spacing: 0.24em; }
+.chapmenu-panel .end-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.chapmenu-panel .end-links .deeper-link { margin-top: 0; }
+.page.summary { max-width: 860px; }
+.sm-part { margin: 0 0 40px; scroll-margin-top: 80px; }
+.sm-part h2 { font-size: var(--step-2); margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.sm-q { font-family: var(--display); font-size: 1.02rem; line-height: 1.55; margin: 0 0 14px; padding: 12px 16px; background: var(--panel); border-left: 3px solid var(--teal); border-radius: 0 6px 6px 0; }
+.sm-part > p { font-size: 1.05rem; margin: 0 0 14px; }
+.sm-part p.sm-close { margin: 16px 0 0; font-style: italic; }
+.sm-respond { scroll-margin-top: 80px; }
+.sm-respond h2 { font-size: var(--step-2); margin: 0 0 12px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+
+.card-art { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 4px; padding: 18px 20px 46px;
+  background: linear-gradient(135deg, #0F6B6F 0%, #2F4858 100%); color: #fff; }
+.card-art span { font-family: var(--display); font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.92; }
+.card-art span.big { font-family: var(--body); font-size: 1.7rem; letter-spacing: 0; text-transform: none; opacity: 1; }
+.text-hero { margin: 0 0 22px; border-radius: 8px; padding: 34px 28px; background: linear-gradient(135deg, #0F6B6F 0%, #2F4858 100%); color: #fff; }
+.text-hero span { display: inline-block; font-family: var(--display); font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; margin: 2px 14px 2px 0; opacity: 0.95; }
+
+/* ---------- going deeper ---------- */
+.deeper-card { border-color: var(--teal); background: var(--panel); }
+.chapmenu-panel .deeper-link { display: block; margin-top: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; text-align: center; text-decoration: none; color: var(--teal); font-weight: 600; font-size: 0.9rem; }
+.chapmenu-panel .deeper-link:hover, .chapmenu-panel .deeper-link[aria-current="page"] { border-color: var(--teal); background: var(--teal-soft); }
+.page.deeper { max-width: 900px; }
+.deeper-hero { margin: 0 0 22px; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 7; background: #222; }
+.deeper-hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.deeper-toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 32px; }
+.deeper-toc button { font-family: var(--display); font-size: 0.85rem; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; }
+.deeper-toc button:hover { border-color: var(--teal); color: var(--teal); }
+.dg { margin: 0 0 42px; scroll-margin-top: 80px; }
+.dg h2 { font-size: var(--step-2); margin: 0 0 14px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.dg h3 { font-size: 1.05rem; margin: 24px 0 10px; }
+.dg > p { margin: 0 0 14px; font-size: 1.05rem; }
+.dg-facts { margin: 0; }
+.dg-facts div { display: grid; grid-template-columns: 170px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.dg-facts dt { font-family: var(--display); font-weight: 700; font-size: 0.9rem; color: var(--teal); }
+.dg-facts dd { margin: 0; font-size: 1.02rem; }
+.dg-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.dg-list li { padding: 12px 16px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--teal); border-radius: 0 6px 6px 0; font-size: 1.02rem; }
+.dg-list strong { display: block; font-family: var(--display); font-size: 0.92rem; margin-bottom: 3px; }
+.dg-bar { display: flex; height: 36px; border-radius: 6px; overflow: hidden; margin: 4px 0 4px; }
+.dg-bar a { display: block; min-width: 5px; }
+.dg-bar a:hover { filter: brightness(1.15); }
+.dg-scale { position: relative; height: 16px; font-family: var(--display); font-size: 0.72rem; color: var(--muted); margin: 0 0 18px; }
+.dg-scale span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.dg-scale span:first-child { transform: none; }
+.dg-scale span:last-child { transform: translateX(-100%); }
+.dg-table { width: 100%; border-collapse: collapse; font-size: 0.96rem; margin: 0 0 8px; }
+.dg-table th { text-align: left; font-family: var(--display); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding: 8px 10px; border-bottom: 2px solid var(--line); }
+.dg-table td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.dg-table td.sec { font-family: var(--display); font-weight: 600; font-size: 0.92rem; }
+.dg-table td.chs { font-family: var(--display); font-size: 0.92rem; white-space: nowrap; }
+.dg-table .kv { display: block; color: var(--muted); font-style: italic; margin-top: 2px; }
+.dg-sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; }
+.dg-rounds { width: 100%; border-collapse: collapse; font-family: var(--display); font-size: 0.88rem; text-align: center; margin: 0 0 8px; }
+.dg-rounds th, .dg-rounds td { border: 1px solid var(--line); padding: 7px 4px; }
+.dg-rounds th { background: var(--panel); font-size: 0.78rem; }
+.dg-rounds th:first-child, .dg-rounds td:first-child { text-align: left; padding-left: 10px; }
+.dg-rounds .job { color: var(--teal); font-weight: 600; }
+.dg-note { font-family: var(--display); font-size: 0.86rem; color: var(--muted); margin: 0 0 10px; }
+.dg-themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin: 0 0 8px; }
+.dg-themes div { padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+.dg-themes h4 { margin: 0 0 6px; font-family: var(--display); font-size: 0.98rem; color: var(--teal); }
+.dg-themes p { margin: 0; font-size: 0.98rem; }
+.dg-journey { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 6px; align-items: center; }
+.dg-journey li { padding: 7px 12px; border-radius: 999px; background: var(--teal-soft); border: 1px solid var(--line); font-family: var(--display); font-size: 0.86rem; }
+.dg-journey li span { color: var(--muted); margin-left: 6px; font-size: 0.78rem; }
+.dg-journey li.arr { background: none; border: 0; padding: 0 2px; color: var(--muted); }
+.dg-res { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.dg-res li { padding: 14px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.dg-res a { font-family: var(--display); font-weight: 600; font-size: 1.02rem; }
+.dg-res p { margin: 4px 0 2px; font-size: 0.98rem; }
+.dg-res small { font-family: var(--display); color: var(--muted); font-size: 0.78rem; word-break: break-all; }
+@media (max-width: 640px) {
+  .dg-facts div { grid-template-columns: 1fr; gap: 2px; }
+  .dg-table thead { display: none; }
+  .dg-table, .dg-table tbody, .dg-table tr, .dg-table td { display: block; width: 100%; }
+  .dg-table tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .dg-table td { border: 0; padding: 2px 0; }
+  .dg-table td.chs::before { content: attr(data-l) " "; color: var(--muted); }
+  .dg-table td.chs { font-size: 0.86rem; }
+  .dg-rounds { font-size: 0.76rem; }
+  .dg-rounds th, .dg-rounds td { padding: 6px 2px; }
+  .deeper-hero { aspect-ratio: 16 / 9; }
+}
+
+footer.site { border-top: 1px solid var(--line); font-family: var(--display); font-size: 0.8rem; color: var(--muted); }
+footer.site .wrap { padding-top: 24px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+
+@media (max-width: 960px) {
+  .chapter-grid { grid-template-columns: minmax(0, 1fr); padding-top: 20px; }
+  .guide { display: none; }
+  .guide-mobile { display: block; margin: 0 0 22px; font-family: var(--display); font-size: 0.95rem; }
+  .guide-mobile summary { cursor: pointer; font-weight: 600; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+  .guide-mobile ol { margin: 10px 0 0; padding-left: 1.3em; }
+  .guide-mobile li { margin: 4px 0; }
+  .guide-mobile li button { background: none; border: 0; padding: 2px 0; color: var(--teal); cursor: pointer; text-align: left; text-decoration: underline; text-underline-offset: 0.18em; }
+  .welcome, .about { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  body { font-size: 1.0625rem; }
+  .cover { grid-template-columns: 1fr; }
+  .cover-img { max-width: 220px; }
+  .feature { grid-template-columns: 1fr; }
+  .navlabel { display: none; }
+  .topbar-inner { gap: 4px; padding: 8px 12px; }
+  .brand { font-size: 0.72rem; letter-spacing: 0.08em; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .band .meta { display: none; }
+  .hero { margin-top: 12px; border-radius: 4px; }
+  .pager { grid-template-columns: 1fr; }
+  .pager .next { grid-column: 1; }
+  .chapmenu-panel { position: fixed; left: 12px; right: 12px; top: 56px; width: auto; max-height: calc(100vh - 68px); max-height: calc(100dvh - 68px); overflow-y: auto; overscroll-behavior: contain; }
+  .types > li { padding-left: 20px; padding-top: 58px; }
+}
+/* ---------- app ---------- */
+.backbtn { display: none; }
+/* ---------- link back to the Visual Bible library ---------- */
+.libbtn { color: var(--muted); padding-left: 8px; padding-right: 12px; margin-left: -8px; border-radius: 6px 0 0 6px; position: relative; }
+.libbtn::after { content: ""; position: absolute; right: 0; top: 7px; bottom: 7px; border-right: 1px solid var(--line); }
+.libbtn:hover, .libbtn:focus-visible { color: var(--teal); }
+.chapmenu-panel .lib-link { margin-top: 8px; color: var(--muted); font-weight: 500; }
+.chapmenu-panel .lib-link:hover { color: var(--teal); }
+@media (max-width: 680px) { .libbtn { margin-left: -4px; padding: 6px 9px 6px 6px; } }
+@media (max-width: 360px) { .topbar-inner .navbtn { padding-left: 6px; padding-right: 6px; } .topbar-inner .libbtn { padding-right: 8px; } }
+@media (max-width: 680px) { .standalone .topbar-inner .navbtn { padding-left: 7px; padding-right: 7px; } .standalone .topbar-inner .libbtn { padding-right: 8px; } }
+@media (max-width: 360px) { .standalone .topbar-inner .navbtn { padding-left: 4px; padding-right: 4px; } .standalone .brand { letter-spacing: 0.03em; } }
+/* brand-fit: tighten a long title only when it would be cut off */
+.brand.fit1 { letter-spacing: 0.02em; }
+.brand.fit2 { letter-spacing: 0; font-size: 0.66rem; }
+.topbar-inner.tight { gap: 2px; }
+.topbar-inner.tight .navbtn { padding-left: 3px; padding-right: 3px; }
+.brand.fit3 { font-size: 0.58rem; }
+.standalone .backbtn:not([hidden]) { display: inline-flex; padding: 6px 8px; margin-left: -6px; }
+.install-card {
+  display: flex; gap: 16px; align-items: flex-start; justify-content: space-between;
+  margin: 20px 0 0; padding: 16px 18px; border-radius: 8px; background: var(--teal-soft); border: 1px solid var(--teal);
+  font-family: var(--display); font-size: 0.95rem; line-height: 1.45;
+}
+.install-card strong { display: block; margin-bottom: 4px; }
+.install-card p { margin: 0; }
+.install-card svg { vertical-align: -3px; }
+.install-card button { flex: none; background: none; border: 0; color: var(--teal); font-weight: 600; cursor: pointer; padding: 4px 0; }
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 12px; }
+.steps li { counter-increment: s; position: relative; padding: 14px 18px 14px 58px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; font-family: var(--display); font-size: 1rem; line-height: 1.45; }
+.steps li::before { content: counter(s); position: absolute; left: 16px; top: 12px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--teal); color: var(--paper); font-weight: 700; font-size: 0.9rem; }
+.steps svg { vertical-align: -3px; }
+.page h2.sub { font-size: 1.15rem; margin: 30px 0 12px; }
+.page ul.notes { font-family: var(--display); font-size: 0.98rem; line-height: 1.5; padding-left: 1.2em; margin: 0 0 1em; }
+.page ul.notes li { margin: 0 0 8px; }
+.toast {
+  position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 50;
+  display: flex; gap: 14px; align-items: center; max-width: calc(100% - 32px);
+  background: var(--ink); color: var(--paper); border-radius: 8px; padding: 12px 16px; font-family: var(--display); font-size: 0.92rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+.toast[hidden] { display: none; }
+.toast button { background: none; border: 0; color: var(--paper); font-weight: 700; text-decoration: underline; cursor: pointer; padding: 0; white-space: nowrap; flex: none; }
+footer.site a { color: inherit; }
+
+/* ---------- highlights ---------- */
+mark.hl { color: inherit; background: transparent; border-radius: 2px; cursor: pointer; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+mark.hl[data-c="green"] { background: var(--hl-green); }
+mark.hl[data-c="blue"] { background: var(--hl-blue); }
+.hlbar {
+  position: fixed; z-index: 60; display: flex; align-items: center; gap: 2px; padding: 5px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px;
+  box-shadow: 0 8px 26px rgba(0,0,0,0.2); font-family: var(--display); font-size: 0.85rem;
+  -webkit-user-select: none; user-select: none; touch-action: manipulation;
+}
+.hlbar[hidden] { display: none; }
+.hlbar button {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 38px; padding: 6px 12px;
+  border: 0; border-radius: 999px; background: none; color: var(--ink); cursor: pointer; font-weight: 500; white-space: nowrap;
+}
+.hlbar button:hover, .hlbar button:focus-visible { background: var(--panel); }
+.hlbar .sep { width: 1px; align-self: stretch; margin: 6px 3px; background: var(--line); }
+.sw { display: inline-block; width: 18px; height: 18px; flex: none; border-radius: 50%; border: 1px solid rgba(0,0,0,0.18); vertical-align: -3px; }
+.sw.green { background: var(--hl-green); }
+.sw.blue { background: var(--hl-blue); }
+.hlbar button[aria-pressed="true"] .sw { box-shadow: 0 0 0 2px var(--surface), 0 0 0 4px var(--teal); }
+.hl-tools { color: var(--muted); }
+.hl-tools p { margin: 0 0 8px; line-height: 1.4; }
+.hl-tools .hl-count { color: var(--ink); font-variant-numeric: tabular-nums; }
+.linkbtn {
+  background: none; border: 0; padding: 2px 0; margin-right: 14px; color: var(--teal); cursor: pointer;
+  font-family: var(--display); font-size: inherit; text-decoration: underline; text-underline-offset: 0.18em;
+}
+.guide-mobile .hl-tools { margin: 14px 0 4px; padding-top: 10px; border-top: 1px solid var(--line); }
+.guide-mobile .hl-tools h3 { font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 6px; color: var(--muted); }
+/* ---------- study links (below Highlights) ---------- */
+.study-links { margin: 22px 0 0; }
+.study-links ul { list-style: none; margin: 0; padding: 0; }
+.study-links li { margin: 0 0 8px; }
+.study-links a { display: block; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; color: var(--teal); font-weight: 600; line-height: 1.3; }
+.study-links a:hover, .study-links a:focus-visible { border-color: var(--teal); background: var(--teal-soft); }
+.study-links small { display: block; margin-top: 2px; font-weight: 400; font-size: 0.78rem; color: var(--muted); }
+.guide-mobile .study-links { margin: 14px 0 4px; padding-top: 10px; border-top: 1px solid var(--line); }
+.guide-mobile .study-links h3 { font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 6px; color: var(--muted); }
+.hl-review { margin: 40px 0 0; padding-top: 8px; border-top: 1px solid var(--line); }
+.hl-review .toolbar { margin-bottom: 18px; }
+.hl-list { list-style: none; padding: 0; margin: 0 0 8px; }
+.hl-list li { display: grid; grid-template-columns: 18px 1fr; gap: 4px 12px; margin: 0 0 16px; }
+.hl-list .sw { margin-top: 5px; }
+.hl-list .hl-text { margin: 0; }
+.hl-list .hl-acts { grid-column: 2; font-size: 0.85rem; }
+.about .ai-note { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
+.about .ai-note h3 { color: var(--ink); margin-bottom: 10px; }
+.about .verse-quote { font-style: italic; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="navbtn backbtn" type="button" id="back-btn" aria-label="Back" hidden><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3.5L5.5 9l5.5 5.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <a class="navbtn libbtn" href="https://ralphennis.com/visual-bible" id="nav-library" aria-label="Visual Bible: all books" title="All Visual Bible books"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2.5h3v11H2zM6 2.5h3v11H6z" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/><path d="M10.2 3.6l2.7-.7 2.3 10.2-2.7.7z" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linejoin="round"/></svg><span class="navlabel">Visual Bible</span></a>
+    <a class="brand" href="#home">Visual <span>1 Thessalonians</span></a>
+    <details class="chapmenu" id="chapmenu">
+      <summary class="navbtn" id="chapmenu-btn" aria-label="Choose a chapter">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3h12M2 8h12M2 13h12" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+        <span class="navlabel">Chapters</span>
+      </summary>
+      <div class="chapmenu-panel">
+        <p>1 Thessalonians</p>
+        <div class="chapgrid" id="chapgrid"></div>
+        <div class="end-links"><a class="deeper-link" href="#summary" id="nav-summary">Summary</a><a class="deeper-link" href="#deeper" id="nav-deeper">Going Deeper</a></div><a class="deeper-link lib-link" href="https://ralphennis.com/visual-bible">← All Visual Bible books</a>
+      </div>
+    </details>
+    <a class="navbtn" href="#discussion" id="nav-discussion"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3.5h11v7h-6l-3 2.5v-2.5h-2z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/></svg><span class="navlabel">Group guide</span></a>
+    <a class="navbtn" href="#responses" id="nav-responses"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13.5V3.5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v10l-5-3z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/></svg><span class="navlabel">My responses</span> <span class="count" id="resp-count">0</span></a>
+    <button class="navbtn" type="button" id="search-btn" aria-expanded="false" aria-controls="searchbar"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.6" fill="none"/><path d="M10.5 10.5L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="navlabel">Search</span></button>
+  </div>
+  <div class="searchbar" id="searchbar" hidden>
+    <div class="searchbar-inner">
+      <label class="sr-only" for="search-input">Search 1 Thessalonians and the reflection questions</label>
+      <input id="search-input" type="search" placeholder="Search the text and questions, e.g. “hope”, “coming”, “rejoice”" autocomplete="off">
+      <ul class="results" id="results"></ul>
+      <p class="results-note" id="results-note"></p>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>Visual 1 Thessalonians · Photographs from <a href="https://pixabay.com">Pixabay</a> · <a href="#credits">Photo credits</a></span>
+    <span>Scripture: World English Bible (WEB), public domain.</span>
+    <a href="https://ralphennis.com/visual-bible">Visual Bible Project: all books</a>
+    <a href="#install">Install Visual 1 Thessalonians on your phone</a>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" hidden><span id="toast-text"></span><button type="button" id="toast-btn"></button></div>
+
+<script type="application/json" id="book-data">{"cover":{"src":"img/cover.jpg","w":853,"h":1280,"alt":"The sun rising above a sea of clouds"},"coverAlt":"The sun rising above a sea of clouds","welcome":["Paul wrote 1 Thessalonians to a young church in Thessalonica, a busy port city in what is now northern Greece. He had been forced to leave them after only a short time, and he was overjoyed to hear that they were standing firm. He thanks God for their “work of faith and labor of love and perseverance of hope” (1:3), and he reminds them how they “turned to God from idols, to serve a living and true God” (1:9). He comforts them with the hope of Jesus’ coming: “So we will be with the Lord forever” (4:17). And he calls them to “Always rejoice. Pray without ceasing. In everything give thanks” (5:16–18).","Visual 1 Thessalonians sets the full text of 1 Thessalonians, in the World English Bible, beside photographs and questions for reflection. The photographs are not pictures of Bible scenes. They are images from everyday life, chosen to help you connect your own life with the message of 1 Thessalonians.","As you read, take time with each image. Notice what you see and what you feel. The questions are marked HEAD, HEART and ACTION. Head questions help you understand what the passage says. Heart questions invite you to notice your feelings and attitudes before God. Action questions ask what you will do in response. Use them on your own, with a friend or in a group. The goal is to link LIFE and SCRIPTURE through IMAGES.","You can write your responses right on the page, in the boxes beneath each question, and highlight words in the text that speak to you.","At the end of the book, after 1 Thessalonians 5, you will find two more sections. The Summary reviews the Master Questions for the whole book of 1 Thessalonians, with boxes for your responses. Going Deeper is a short study guide with an overview of the author and the book, historical and cultural insights, a chart of the whole book, its major themes and emotions, and free online resources such as Blue Letter Bible, commentaries and videos."],"strips":[{"src":"img/welcome-1.jpg","w":853,"h":1280,"alt":"A Byzantine church in Thessaloniki"},{"src":"img/welcome-2.jpg","w":853,"h":1280,"alt":"An old letter with pink carnations"},{"src":"img/welcome-3.jpg","w":960,"h":1280,"alt":"A person lifting their hands toward the sunrise"}],"chapters":[{"num":1,"hero":{"src":"img/ths01-hero.jpg","w":1100,"h":755,"alt":"Cranes and cargo ships in the port of Thessaloniki"},"blocks":[{"type":"h2","text":"Greeting"},{"type":"p","html":"<sup class=\"v\">1<\/sup> Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ."},{"type":"q","id":"1.1","field":"q1","text":"<b>Head:<\/b> Look at the image that opens this chapter. Paul writes “to the assembly of the Thessalonians” (v. 1), a young church in a busy port city of Macedonia. What do you imagine it was like to be a new believer there?"},{"type":"h2","text":"The Thessalonians’ Faith and Example"},{"type":"p","html":"<sup class=\"v\">2<\/sup> We always give thanks to God for all of you, mentioning you in our prayers,"},{"type":"img","src":"img/ths01-v03.jpg","w":1100,"h":825,"alt":"Work-worn hands holding freshly dug potatoes"},{"type":"p","html":"<sup class=\"v\">3<\/sup> remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father. <sup class=\"v\">4<\/sup> We know, brothers loved by God, that you are chosen, <sup class=\"v\">5<\/sup> and that our Good News came to you not in word only, but also in power, and in the Holy Spirit, and with much assurance. You know what kind of men we showed ourselves to be among you for your sake."},{"type":"q","id":"1.2","field":"q2","text":"<b>Heart:<\/b> Consider the image of the hands holding the harvest. Paul remembers their “work of faith and labor of love and perseverance of hope” (v. 3). Where do you see faith, love and hope at work in your life?"},{"type":"q","id":"1.3","field":"q3","text":"<b>Heart:<\/b> The Good News came “not in word only, but also in power, and in the Holy Spirit, and with much assurance” (v. 5). How did the Good News come to you?"},{"type":"img","src":"img/ths01-v06.jpg","w":1100,"h":825,"alt":"An experienced craftsman teaching a young apprentice"},{"type":"p","html":"<sup class=\"v\">6<\/sup> You became imitators of us and of the Lord, having received the word in much affliction, with joy of the Holy Spirit, <sup class=\"v\">7<\/sup> so that you became an example to all who believe in Macedonia and in Achaia."},{"type":"q","id":"1.4","field":"q4","text":"<b>Action:<\/b> Look at the image of the apprentice. “You became imitators of us and of the Lord” (v. 6). Whose faith have you imitated? Who might be imitating yours? What example will you set this week?"},{"type":"q","id":"1.5","field":"q5","text":"<b>Head:<\/b> They received the word “in much affliction, with joy of the Holy Spirit” (v. 6). How can joy and hardship exist together?"},{"type":"img","src":"img/ths01-v08.jpg","w":1100,"h":733,"alt":"A drop of water sending out ripples"},{"type":"p","html":"<sup class=\"v\">8<\/sup> For from you the word of the Lord has been declared, not only in Macedonia and Achaia, but also in every place your faith toward God has gone out, so that we need not to say anything."},{"type":"q","id":"1.6","field":"q6","text":"<b>Action:<\/b> Consider the image of the ripples. “From you the word of the Lord has been declared” (v. 8). How might your faith spread to the people around you? With whom will you share it this week?"},{"type":"img","src":"img/ths01-v09.jpg","w":1100,"h":733,"alt":"A person walking up a hill toward a great tree in the evening light"},{"type":"p","html":"<sup class=\"v\">9<\/sup> For they themselves report concerning us what kind of a reception we had from you, and how you turned to God from idols, to serve a living and true God,"},{"type":"q","id":"1.7","field":"q7","text":"<b>Head:<\/b> Look at the image of the person walking toward the light on the hill. They “turned to God from idols, to serve a living and true God” (v. 9). What modern idols compete for our devotion?"},{"type":"img","src":"img/ths01-v10.jpg","w":1100,"h":733,"alt":"A lone figure watching the horizon at dusk"},{"type":"p","html":"<sup class=\"v\">10<\/sup> and to wait for his Son from heaven, whom he raised from the dead: Jesus, who delivers us from the wrath to come."},{"type":"q","id":"1.8","field":"q8","text":"<b>Heart:<\/b> Consider the image of the horizon. They waited “for his Son from heaven” (v. 10). How does waiting for Jesus’ return shape the way you live today?"},{"type":"q","id":"1.9","field":"q9","text":"<b>Head:<\/b> Look again at the image that opens this chapter. Like goods shipped out from a busy port, “from you the word of the Lord has been declared, not only in Macedonia and Achaia, but also in every place” (v. 8). Where might your faith travel through the people you know?"}],"prayer":"God, you rescue us from the wrath to come through your Son Jesus (1:10). Give me wisdom as I read, and help me turn from every idol to serve you."},{"num":2,"hero":{"src":"img/ths02-hero.jpg","w":1100,"h":733,"alt":"A mother cradling her baby"},"blocks":[{"type":"h2","text":"Paul’s Ministry in Thessalonica"},{"type":"p","html":"<sup class=\"v\">1<\/sup> For you yourselves know, brothers, our visit to you wasn’t in vain, <sup class=\"v\">2<\/sup> but having suffered before and been shamefully treated, as you know, at Philippi, we grew bold in our God to tell you the Good News of God in much conflict. <sup class=\"v\">3<\/sup> For our exhortation is not of error, nor of uncleanness, nor in deception. <sup class=\"v\">4<\/sup> But even as we have been approved by God to be entrusted with the Good News, so we speak: not as pleasing men, but God, who tests our hearts. <sup class=\"v\">5<\/sup> For neither were we at any time found using words of flattery, as you know, nor a cloak of covetousness (God is witness), <sup class=\"v\">6<\/sup> nor seeking glory from men (neither from you nor from others), when we might have claimed authority as apostles of Christ. <sup class=\"v\">7<\/sup> But we were gentle among you, like a nursing mother cherishes her own children."},{"type":"q","id":"2.1","field":"q10","text":"<b>Heart:<\/b> Paul and his friends had been “shamefully treated” at Philippi, yet they “grew bold in our God” (v. 2). What gives you courage to speak about God after a hard experience?"},{"type":"q","id":"2.2","field":"q11","text":"<b>Heart:<\/b> “So we speak: not as pleasing men, but God, who tests our hearts” (v. 4). Whose approval matters most to you when you speak about your faith?"},{"type":"p","html":"<sup class=\"v\">8<\/sup> Even so, affectionately longing for you, we were well pleased to impart to you, not the Good News of God only, but also our own souls, because you had become very dear to us."},{"type":"q","id":"2.3","field":"q12","text":"<b>Action:<\/b> Look at the image that opens this chapter. Paul was gentle “like a nursing mother cherishes her own children” (v. 7). They shared “not the Good News of God only, but also our own souls” (v. 8). Who has shared both the Good News and their life with you? With whom will you share yours?"},{"type":"img","src":"img/ths02-v09.jpg","w":1100,"h":732,"alt":"A craftsman at work in his workshop"},{"type":"p","html":"<sup class=\"v\">9<\/sup> For you remember, brothers, our labor and travail; for working night and day, that we might not burden any of you, we preached to you the Good News of God. <sup class=\"v\">10<\/sup> You are witnesses with God how holy, righteously, and blamelessly we behaved ourselves toward you who believe."},{"type":"q","id":"2.4","field":"q13","text":"<b>Head:<\/b> Consider the image of the craftsman in his workshop. Paul worked “night and day, that we might not burden any of you” (v. 9). How can our work and generosity make the Good News more believable?"},{"type":"img","src":"img/ths02-v11.jpg","w":1100,"h":733,"alt":"A father and son playing together at sunset"},{"type":"p","html":"<sup class=\"v\">11<\/sup> As you know, we exhorted, comforted, and implored every one of you, as a father does his own children, <sup class=\"v\">12<\/sup> to the end that you should walk worthily of God, who calls you into his own Kingdom and glory."},{"type":"q","id":"2.5","field":"q14","text":"<b>Heart:<\/b> Look at the image of the father and son. Paul encouraged them “as a father does his own children” (v. 11), so that they would “walk worthily of God” (v. 12). Who has encouraged you like a loving father?"},{"type":"q","id":"2.6","field":"q15","text":"<b>Heart:<\/b> Look again at the image of the mother cradling her baby. Paul and his friends were “well pleased to impart to you, not the Good News of God only, but also our own souls” (v. 8). Who has shared their life with you, and not just their words?"},{"type":"h2","text":"The Word of God at Work"},{"type":"img","src":"img/ths02-v13.jpg","w":1100,"h":785,"alt":"An open Bible on a wooden table"},{"type":"p","html":"<sup class=\"v\">13<\/sup> For this cause we also thank God without ceasing, that when you received from us the word of the message of God, you accepted it not as the word of men, but as it is in truth, the word of God, which also works in you who believe. <sup class=\"v\">14<\/sup> For you, brothers, became imitators of the assemblies of God which are in Judea in Christ Jesus; for you also suffered the same things from your own countrymen, even as they did from the Jews <sup class=\"v\">15<\/sup> who killed both the Lord Jesus and their own prophets, and drove us out, and don’t please God, and are contrary to all men, <sup class=\"v\">16<\/sup> forbidding us to speak to the Gentiles that they may be saved, to fill up their sins always. But wrath has come on them to the uttermost."},{"type":"q","id":"2.7","field":"q16","text":"<b>Head:<\/b> Consider the image of the open Bible. They received God’s message “not as the word of men, but as it is in truth, the word of God, which also works in you who believe” (v. 13). What difference does it make to receive the Bible as God’s word? How has it been at work in you?"},{"type":"q","id":"2.8","field":"q17","text":"<b>Action:<\/b> The Thessalonians “suffered the same things from your own countrymen” (v. 14). How can believers support one another when following Jesus brings opposition? Whom could you support this week?"},{"type":"h2","text":"Paul’s Longing to See Them"},{"type":"img","src":"img/ths02-v17.jpg","w":1100,"h":730,"alt":"A traveler with head bowed at a train window"},{"type":"p","html":"<sup class=\"v\">17<\/sup> But we, brothers, being bereaved of you for a short season, in presence, not in heart, tried even harder to see your face with great desire, <sup class=\"v\">18<\/sup> because we wanted to come to you—indeed, I, Paul, once and again—but Satan hindered us. <sup class=\"v\">19<\/sup> For what is our hope, or joy, or crown of rejoicing? Isn’t it even you, before our Lord Jesus at his coming?"},{"type":"q","id":"2.9","field":"q18","text":"<b>Heart:<\/b> Look at the image of the traveler at the train window. Paul was separated from them “in presence, not in heart” (v. 17). Who do you long to see again? How can you stay close in heart?"},{"type":"img","src":"img/ths02-v20.jpg","w":1100,"h":733,"alt":"A graduate celebrating as confetti flies"},{"type":"p","html":"<sup class=\"v\">20<\/sup> For you are our glory and our joy."},{"type":"q","id":"2.10","field":"q19","text":"<b>Action:<\/b> Consider the image of the graduate celebrating. Paul tells them, “You are our glory and our joy” (v. 20). Who are the people who bring you that kind of joy? Tell one of them this week."}],"prayer":"Father in heaven, you call us into your own Kingdom and glory (2:12). Give me wisdom as I read, and help me receive your word as truly your word."},{"num":3,"hero":{"src":"img/ths03-hero.jpg","w":1100,"h":655,"alt":"A man sitting alone by a window looking out over the city"},"blocks":[{"type":"h2","text":"Timothy Sent to Strengthen Them"},{"type":"p","html":"<sup class=\"v\">1<\/sup> Therefore when we couldn’t stand it any longer, we thought it good to be left behind at Athens alone,"},{"type":"q","id":"3.1","field":"q20","text":"<b>Heart:<\/b> Look at the image that opens this chapter. Paul “couldn’t stand it any longer” and stayed behind “at Athens alone” (v. 1). When have you felt anxious about someone you love who was far away?"},{"type":"img","src":"img/ths03-v02.jpg","w":1100,"h":734,"alt":"A traveler with a bag walking down a country road"},{"type":"p","html":"<sup class=\"v\">2<\/sup> and sent Timothy, our brother and God’s servant in the Good News of Christ, to establish you, and to comfort you concerning your faith,"},{"type":"q","id":"3.2","field":"q21","text":"<b>Action:<\/b> Consider the image of the traveler. Paul sent Timothy “to establish you, and to comfort you concerning your faith” (v. 2). Whom will you encourage in their faith this week?"},{"type":"img","src":"img/ths03-v03.jpg","w":1100,"h":733,"alt":"Waves crashing against a lighthouse under storm clouds"},{"type":"p","html":"<sup class=\"v\">3<\/sup> that no one would be moved by these afflictions. For you know that we are appointed to this task. <sup class=\"v\">4<\/sup> For most certainly, when we were with you, we told you beforehand that we are to suffer affliction, even as it happened, and you know. <sup class=\"v\">5<\/sup> For this cause I also, when I couldn’t stand it any longer, sent that I might know your faith, for fear that by any means the tempter had tempted you, and our labor would have been in vain."},{"type":"q","id":"3.3","field":"q22","text":"<b>Head:<\/b> Look at the image of the lighthouse in the storm. Paul wanted “that no one would be moved by these afflictions” (v. 3). What helps believers stay steady when troubles come?"},{"type":"h2","text":"Good News from Timothy"},{"type":"img","src":"img/ths03-v06.jpg","w":1100,"h":924,"alt":"An older person’s hands holding a handwritten letter"},{"type":"p","html":"<sup class=\"v\">6<\/sup> But when Timothy came just now to us from you, and brought us glad news of your faith and love, and that you have good memories of us always, longing to see us, even as we also long to see you, <sup class=\"v\">7<\/sup> for this cause, brothers, we were comforted over you in all our distress and affliction through your faith. <sup class=\"v\">8<\/sup> For now we live, if you stand fast in the Lord. <sup class=\"v\">9<\/sup> For what thanksgiving can we render again to God for you, for all the joy with which we rejoice for your sakes before our God, <sup class=\"v\">10<\/sup> night and day praying exceedingly that we may see your face, and may perfect that which is lacking in your faith?"},{"type":"q","id":"3.4","field":"q23","text":"<b>Heart:<\/b> Consider the image of the letter. Timothy “brought us glad news of your faith and love” (v. 6). How does good news about someone’s faith encourage you?"},{"type":"q","id":"3.5","field":"q24","text":"<b>Head:<\/b> “For now we live, if you stand fast in the Lord” (v. 8). Why does Paul care so much about whether they stand firm?"},{"type":"q","id":"3.6","field":"q25","text":"<b>Action:<\/b> Paul was “night and day praying exceedingly” for them (v. 10). Who are you praying for regularly? Whom will you add to your prayers this week?"},{"type":"q","id":"3.7","field":"q26","text":"<b>Action:<\/b> Look again at the image of the lighthouse in the storm. Paul writes, “For now we live, if you stand fast in the Lord” (v. 8). Whose faith encourages you? Will you tell them this week?"},{"type":"h2","text":"Paul’s Prayer for Them"},{"type":"p","html":"<sup class=\"v\">11<\/sup> Now may our God and Father himself, and our Lord Jesus Christ, direct our way to you."},{"type":"img","src":"img/ths03-v12.jpg","w":1100,"h":731,"alt":"A father and children having a picnic together"},{"type":"p","html":"<sup class=\"v\">12<\/sup> May the Lord make you to increase and abound in love toward one another, and toward all men, even as we also do toward you,"},{"type":"q","id":"3.8","field":"q27","text":"<b>Heart:<\/b> Look at the image of the family picnic. “May the Lord make you to increase and abound in love toward one another, and toward all men” (v. 12). Where would you like your love to grow?"},{"type":"img","src":"img/ths03-v13.jpg","w":1100,"h":733,"alt":"The sun shining through glowing clouds"},{"type":"p","html":"<sup class=\"v\">13<\/sup> to the end he may establish your hearts blameless in holiness before our God and Father at the coming of our Lord Jesus with all his saints."},{"type":"q","id":"3.9","field":"q28","text":"<b>Head:<\/b> Consider the image of the sunrise. Paul prays that God would “establish your hearts blameless in holiness” (v. 13). What would it look like for a heart to be strengthened in holiness?"}],"prayer":"God, you make your people increase and overflow in love for one another (3:12). Give me wisdom as I read, and strengthen my heart to stand firm."},{"num":4,"hero":{"src":"img/ths04-hero.jpg","w":1100,"h":733,"alt":"White lilies against a blue sky"},"blocks":[{"type":"h2","text":"Living to Please God"},{"type":"p","html":"<sup class=\"v\">1<\/sup> Finally then, brothers, we beg and exhort you in the Lord Jesus, that as you received from us how you ought to walk and to please God, that you abound more and more. <sup class=\"v\">2<\/sup> For you know what instructions we gave you through the Lord Jesus. <sup class=\"v\">3<\/sup> For this is the will of God: your sanctification, that you abstain from sexual immorality, <sup class=\"v\">4<\/sup> that each one of you know how to control his own body in sanctification and honor, <sup class=\"v\">5<\/sup> not in the passion of lust, even as the Gentiles who don’t know God, <sup class=\"v\">6<\/sup> that no one should take advantage of and wrong a brother or sister in this matter; because the Lord is an avenger in all these things, as also we forewarned you and testified. <sup class=\"v\">7<\/sup> For God called us not for uncleanness, but in sanctification. <sup class=\"v\">8<\/sup> Therefore he who rejects this doesn’t reject man, but God, who has also given his Holy Spirit to you."},{"type":"q","id":"4.1","field":"q29","text":"<b>Action:<\/b> Paul urges them to keep living “to please God, that you abound more and more” (v. 1). In what area of life would you like to grow in pleasing God? What step will you take this week?"},{"type":"q","id":"4.2","field":"q30","text":"<b>Head:<\/b> Look at the image that opens this chapter. “For this is the will of God: your sanctification” (v. 3). What does it mean to live a holy life?"},{"type":"q","id":"4.3","field":"q31","text":"<b>Heart:<\/b> “For God called us not for uncleanness, but in sanctification” (v. 7). How does knowing that God has called you help you choose what is pure?"},{"type":"h2","text":"Brotherly Love and a Quiet Life"},{"type":"img","src":"img/ths04-v09.jpg","w":1100,"h":733,"alt":"Three older women walking hand in hand along a country path"},{"type":"p","html":"<sup class=\"v\">9<\/sup> But concerning brotherly love, you have no need that one write to you. For you yourselves are taught by God to love one another, <sup class=\"v\">10<\/sup> for indeed you do it toward all the brothers who are in all Macedonia. But we exhort you, brothers, that you abound more and more;"},{"type":"q","id":"4.4","field":"q32","text":"<b>Head:<\/b> Consider the image of the three friends walking hand in hand. “You yourselves are taught by God to love one another” (v. 9). How does God teach his people to love one another? How has he taught you?"},{"type":"img","src":"img/ths04-v11.jpg","w":1100,"h":733,"alt":"Gloved hands working in a garden"},{"type":"p","html":"<sup class=\"v\">11<\/sup> and that you make it your ambition to lead a quiet life, and to do your own business, and to work with your own hands, even as we instructed you; <sup class=\"v\">12<\/sup> that you may walk properly toward those who are outside, and may have need of nothing."},{"type":"q","id":"4.5","field":"q33","text":"<b>Action:<\/b> Look at the image of the gardener. Paul urges them “to lead a quiet life, and to do your own business, and to work with your own hands” (v. 11). What would a quiet, faithful life look like for you? What will you change this week?"},{"type":"q","id":"4.6","field":"q34","text":"<b>Heart:<\/b> Look again at the image of the gardener. A quiet, hardworking life helps us “walk properly toward those who are outside” (v. 12). How might your daily work speak to people who do not yet know Christ?"},{"type":"h2","text":"The Hope of Christ’s Coming"},{"type":"img","src":"img/ths04-v13.jpg","w":1100,"h":733,"alt":"A cross silhouetted against the rising sun"},{"type":"p","html":"<sup class=\"v\">13<\/sup> But we don’t want you to be ignorant, brothers, concerning those who have fallen asleep, so that you don’t grieve like the rest, who have no hope. <sup class=\"v\">14<\/sup> For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus. <sup class=\"v\">15<\/sup> For this we tell you by the word of the Lord, that we who are alive, who are left until the coming of the Lord, will in no way precede those who have fallen asleep. <sup class=\"v\">16<\/sup> For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first,"},{"type":"q","id":"4.7","field":"q35","text":"<b>Head:<\/b> Consider the image of the cross against the rising sun. Paul does not want us to “grieve like the rest, who have no hope” (v. 13). How does the hope of the resurrection change the way Christians grieve?"},{"type":"q","id":"4.8","field":"q36","text":"<b>Heart:<\/b> “For if we believe that Jesus died and rose again, even so God will bring with him those who have fallen asleep in Jesus” (v. 14). Who are you looking forward to seeing again?"},{"type":"img","src":"img/ths04-v17.jpg","w":1100,"h":733,"alt":"Sunbeams breaking through the clouds over the sea"},{"type":"p","html":"<sup class=\"v\">17<\/sup> then we who are alive, who are left, will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever."},{"type":"q","id":"4.9","field":"q37","text":"<b>Heart:<\/b> Look at the image of the clouds. We “will be caught up together with them in the clouds, to meet the Lord in the air. So we will be with the Lord forever” (v. 17). What does it mean to you that we will be with the Lord forever?"},{"type":"img","src":"img/ths04-v18.jpg","w":1100,"h":733,"alt":"A candle beside a handwritten card of comfort"},{"type":"p","html":"<sup class=\"v\">18<\/sup> Therefore comfort one another with these words."},{"type":"q","id":"4.10","field":"q38","text":"<b>Action:<\/b> Consider the image of the candle and the card of comfort. “Therefore comfort one another with these words” (v. 18). Who needs the comfort of this hope from you? How will you share it this week?"}],"prayer":"Father in heaven, you will bring with Jesus those who have died trusting in him (4:14). Give me wisdom as I read, and help me live to please you and grieve with hope."},{"num":5,"hero":{"src":"img/ths05-hero.jpg","w":1100,"h":618,"alt":"City lights reflected in the water at night"},"blocks":[{"type":"h2","text":"The Day of the Lord"},{"type":"p","html":"<sup class=\"v\">1<\/sup> But concerning the times and the seasons, brothers, you have no need that anything be written to you. <sup class=\"v\">2<\/sup> For you yourselves know well that the day of the Lord comes like a thief in the night. <sup class=\"v\">3<\/sup> For when they are saying, “Peace and safety,” then sudden destruction will come on them, like birth pains on a pregnant woman. Then they will in no way escape. <sup class=\"v\">4<\/sup> But you, brothers, aren’t in darkness, that the day should overtake you like a thief."},{"type":"q","id":"5.1","field":"q39","text":"<b>Head:<\/b> Look at the image that opens this chapter. “The day of the Lord comes like a thief in the night” (v. 2). How can we live ready for Jesus’ return without living in fear?"},{"type":"img","src":"img/ths05-v05.jpg","w":1100,"h":733,"alt":"Morning sunlight on daffodils and a teapot by a window"},{"type":"p","html":"<sup class=\"v\">5<\/sup> You are all children of light and children of the day. We don’t belong to the night, nor to darkness, <sup class=\"v\">6<\/sup> so then let’s not sleep, as the rest do, but let’s watch and be sober. <sup class=\"v\">7<\/sup> For those who sleep, sleep in the night; and those who are drunk are drunk in the night."},{"type":"q","id":"5.2","field":"q40","text":"<b>Head:<\/b> Consider the image of the morning light. “You are all children of light and children of the day” (v. 5). What does it look like to live as a child of the light?"},{"type":"img","src":"img/ths05-v08.jpg","w":1100,"h":905,"alt":"Suits of armor with helmets and breastplates"},{"type":"p","html":"<sup class=\"v\">8<\/sup> But since we belong to the day, let’s be sober, putting on the breastplate of faith and love, and for a helmet, the hope of salvation. <sup class=\"v\">9<\/sup> For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ, <sup class=\"v\">10<\/sup> who died for us, that, whether we wake or sleep, we should live together with him."},{"type":"q","id":"5.3","field":"q41","text":"<b>Heart:<\/b> Look at the image of the armor. We are to put on “the breastplate of faith and love, and for a helmet, the hope of salvation” (v. 8). Which piece of this armor do you most need today?"},{"type":"img","src":"img/ths05-v11.jpg","w":1100,"h":733,"alt":"A child carefully building with colored blocks"},{"type":"p","html":"<sup class=\"v\">11<\/sup> Therefore exhort one another, and build each other up, even as you also do."},{"type":"q","id":"5.4","field":"q42","text":"<b>Action:<\/b> Consider the image of the building blocks. “Therefore exhort one another, and build each other up” (v. 11). Whom will you build up with your words this week?"},{"type":"h2","text":"Final Instructions"},{"type":"p","html":"<sup class=\"v\">12<\/sup> But we beg you, brothers, to know those who labor among you, and are over you in the Lord, and admonish you, <sup class=\"v\">13<\/sup> and to respect and honor them in love for their work’s sake."},{"type":"p","html":"Be at peace among yourselves."},{"type":"q","id":"5.5","field":"q43","text":"<b>Action:<\/b> Paul asks them to honor their leaders and “to respect and honor them in love for their work’s sake” (v. 13). How will you encourage those who lead and serve in your church?"},{"type":"img","src":"img/ths05-v14.jpg","w":1100,"h":688,"alt":"A mother helping her small child walk up the steps"},{"type":"p","html":"<sup class=\"v\">14<\/sup> We exhort you, brothers: Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all. <sup class=\"v\">15<\/sup> See that no one returns evil for evil to anyone, but always follow after that which is good for one another and for all."},{"type":"q","id":"5.6","field":"q44","text":"<b>Action:<\/b> Look at the image of the mother helping her child walk. “Admonish the disorderly; encourage the faint-hearted; support the weak; be patient toward all” (v. 14). Which of these is God asking you to do for someone right now?"},{"type":"q","id":"5.7","field":"q45","text":"<b>Heart:<\/b> “See that no one returns evil for evil to anyone, but always follow after that which is good” (v. 15). When is it hardest for you not to repay wrong with wrong?"},{"type":"p","html":"<sup class=\"v\">16<\/sup> Always rejoice."},{"type":"img","src":"img/ths05-v17.jpg","w":1100,"h":736,"alt":"Hands folded in prayer"},{"type":"p","html":"<sup class=\"v\">17<\/sup> Pray without ceasing."},{"type":"q","id":"5.8","field":"q46","text":"<b>Action:<\/b> Consider the image of the person praying. “Always rejoice. Pray without ceasing. In everything give thanks” (v. 16-18). Which of these three would make the biggest difference in your life? How will you practice it this week?"},{"type":"img","src":"img/ths05-v18.jpg","w":1100,"h":664,"alt":"A thank-you card tied with a ribbon"},{"type":"p","html":"<sup class=\"v\">18<\/sup> In everything give thanks, for this is the will of God in Christ Jesus toward you. <sup class=\"v\">19<\/sup> Don’t quench the Spirit. <sup class=\"v\">20<\/sup> Don’t despise prophecies. <sup class=\"v\">21<\/sup> Test all things, and hold firmly that which is good. <sup class=\"v\">22<\/sup> Abstain from every form of evil."},{"type":"q","id":"5.9","field":"q47","text":"<b>Heart:<\/b> Look at the image of the thank-you note. “In everything give thanks, for this is the will of God in Christ Jesus toward you” (v. 18). What can you thank God for today, even in a hard situation?"},{"type":"q","id":"5.10","field":"q48","text":"<b>Head:<\/b> “Test all things, and hold firmly that which is good” (v. 21). How can believers test what they hear against God’s truth?"},{"type":"h2","text":"Blessing and Greetings"},{"type":"p","html":"<sup class=\"v\">23<\/sup> May the God of peace himself sanctify you completely. May your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ."},{"type":"p","html":"<sup class=\"v\">24<\/sup> He who calls you is faithful, who will also do it. <sup class=\"v\">25<\/sup> Brothers, pray for us. <sup class=\"v\">26<\/sup> Greet all the brothers with a holy kiss. <sup class=\"v\">27<\/sup> I solemnly command you by the Lord that this letter be read to all the holy brothers."},{"type":"q","id":"5.11","field":"q49","text":"<b>Heart:<\/b> Look again at the image of the hands folded in prayer. “He who calls you is faithful, who will also do it” (v. 24). What do you trust God to finish in you?"},{"type":"q","id":"5.12","field":"q50","text":"<b>Heart:<\/b> “He who calls you is faithful, who will also do it” (v. 24). Where do you need to trust God’s faithfulness to finish his work in you?"},{"type":"p","html":"<sup class=\"v\">28<\/sup> The grace of our Lord Jesus Christ be with you. Amen."},{"type":"q","id":"5.13","field":"q51","text":"<b>Heart:<\/b> As you finish 1 Thessalonians, what is one thing God has shown you about hope that you want to remember?"}],"prayer":"God, you are faithful, and you will finish what you began in us (5:24). Give me wisdom as I read, and help me rejoice, pray and give thanks always."}],"discussion":{"intro":"Linking LIFE and SCRIPTURE using IMAGES is best done by asking questions. Visual 1 Thessalonians provides many such questions within the chapters. Below are ten types of image-based questions. These types and examples can help you craft your own questions as you lead group discussions and reflect personally on a passage.","types":[["Image to Story",null,["What story do you see in this image?","If an image is worth a thousand words, what words would you put with this image?"]],["Response to Image",null,["How do you respond to this image?","What emotions or feelings surface in you as you look at the picture?","How might these emotions link to your life story?"]],["Imaginations","a mental image, without looking at a picture",["As you consider the Bible story, how would you imagine it playing out?","How might you imagine yourself in that story?"]],["Link Image to Person",null,["If you put yourself in this picture, where would you be?","What would you be feeling? Thinking? Doing? Saying?","How might this image connect with your longings as a human being? (Consider longings such as: belong, intimacy, protect, provide, build, order, nurture, change, justice, mercy, explore, know, create, transcend.)","What message does this image convey? How might the image appeal to your decisions in life (choice of friends, career, purchases)?"]],["Link Image to Concept",null,["As you look at this image, how might it connect with the concept of grace, mercy, identity or power?","Consider these deep metaphors: balance, transformation, journey, container, connection, resource, control. (Gerald and Lindsay Zaltman, 2008). Which metaphor best relates to this image? Explain."]],["Link Image to Attractions, Aversions and Decisions",null,["Are you attracted to this image? If so, why? How do you usually manage your attractions?","Do you dislike this image? If so, why? How do you usually manage your aversions?","How might this image influence the way you make decisions?"]],["Link Image to God",null,["Where would you imagine God in this picture?","What is he doing? Thinking? Feeling? Saying? Explain why."]],["Link Image to Bible",null,["How do you see this image connecting with this passage?","What image might better connect with this passage for you?"]],["Link Image to Culture",null,["Our culture surrounds us with images. Which images in the past week relate to this passage? How did you respond to them?","What is the message of that image from the culture?","Does that cultural message align with the message of the Bible? Explain."]],["Link Image to Transformation",null,["As you reflect on this image and the passage, what surfaces in your heart? Where are you open to change, or closed to change?","How do this image and passage shape your view of God and his purposes? Is your heart aligned with God’s purposes?","How might this image encourage you in your daily walk with God?"]]]},"credits":[{"where":"Cover","desc":"The sun rising above a sea of clouds","page":"https://pixabay.com/photos/sky-2680049/","user":""},{"where":"Welcome page","desc":"A Byzantine church in Thessaloniki","page":"https://pixabay.com/photos/church-4561336/","user":""},{"where":"Welcome page","desc":"An old letter with pink carnations","page":"https://pixabay.com/photos/letter-1390586/","user":""},{"where":"Welcome page","desc":"A person lifting their hands toward the sunrise","page":"https://pixabay.com/photos/sunset-4509879/","user":""},{"where":"1 Thessalonians 1, opening photo","desc":"Cranes and cargo ships in the port of Thessaloniki","page":"https://pixabay.com/photos/port-7092233/","user":""},{"where":"1 Thessalonians 1, The Thessalonians’ Faith and Example","desc":"Work-worn hands holding freshly dug potatoes","page":"https://pixabay.com/photos/potatoes-2543686/","user":""},{"where":"1 Thessalonians 1, The Thessalonians’ Faith and Example","desc":"An experienced craftsman teaching a young apprentice","page":"https://pixabay.com/photos/shop-2649775/","user":""},{"where":"1 Thessalonians 1, The Thessalonians’ Faith and Example","desc":"A drop of water sending out ripples","page":"https://pixabay.com/photos/drop-of-water-578897/","user":""},{"where":"1 Thessalonians 1, The Thessalonians’ Faith and Example","desc":"A person walking up a hill toward a great tree in the evening light","page":"https://pixabay.com/photos/tree-7040298/","user":""},{"where":"1 Thessalonians 1, The Thessalonians’ Faith and Example","desc":"A lone figure watching the horizon at dusk","page":"https://pixabay.com/photos/beach-1846697/","user":""},{"where":"1 Thessalonians 2, opening photo","desc":"A mother cradling her baby","page":"https://pixabay.com/photos/mother-1866621/","user":""},{"where":"1 Thessalonians 2, Paul’s Ministry in Thessalonica","desc":"A craftsman at work in his workshop","page":"https://pixabay.com/photos/adult-1866533/","user":""},{"where":"1 Thessalonians 2, Paul’s Ministry in Thessalonica","desc":"A father and son playing together at sunset","page":"https://pixabay.com/photos/father-and-son-3315817/","user":""},{"where":"1 Thessalonians 2, The Word of God at Work","desc":"An open Bible on a wooden table","page":"https://pixabay.com/photos/bible-1868070/","user":""},{"where":"1 Thessalonians 2, Paul’s Longing to See Them","desc":"A traveler with head bowed at a train window","page":"https://pixabay.com/photos/woman-3478437/","user":""},{"where":"1 Thessalonians 2, Paul’s Longing to See Them","desc":"A graduate celebrating as confetti flies","page":"https://pixabay.com/photos/graduate-7199797/","user":""},{"where":"1 Thessalonians 3, opening photo","desc":"A man sitting alone by a window looking out over the city","page":"https://pixabay.com/photos/city-1868530/","user":""},{"where":"1 Thessalonians 3, Timothy Sent to Strengthen Them","desc":"A traveler with a bag walking down a country road","page":"https://pixabay.com/photos/suitcase-1412996/","user":""},{"where":"1 Thessalonians 3, Timothy Sent to Strengthen Them","desc":"Waves crashing against a lighthouse under storm clouds","page":"https://pixabay.com/photos/lighthouse-1118474/","user":""},{"where":"1 Thessalonians 3, Good News from Timothy","desc":"An older person’s hands holding a handwritten letter","page":"https://pixabay.com/photos/letter-6128377/","user":""},{"where":"1 Thessalonians 3, Paul’s Prayer for Them","desc":"A father and children having a picnic together","page":"https://pixabay.com/photos/picnic-5174652/","user":""},{"where":"1 Thessalonians 3, Paul’s Prayer for Them","desc":"The sun shining through glowing clouds","page":"https://pixabay.com/photos/sunset-5567813/","user":""},{"where":"1 Thessalonians 4, opening photo","desc":"White lilies against a blue sky","page":"https://pixabay.com/photos/lily-3514352/","user":""},{"where":"1 Thessalonians 4, Brotherly Love and a Quiet Life","desc":"Three older women walking hand in hand along a country path","page":"https://pixabay.com/photos/women-3394510/","user":""},{"where":"1 Thessalonians 4, Brotherly Love and a Quiet Life","desc":"Gloved hands working in a garden","page":"https://pixabay.com/photos/gardening-2518377/","user":""},{"where":"1 Thessalonians 4, The Hope of Christ’s Coming","desc":"A cross silhouetted against the rising sun","page":"https://pixabay.com/photos/cross-1772560/","user":""},{"where":"1 Thessalonians 4, The Hope of Christ’s Coming","desc":"Sunbeams breaking through the clouds over the sea","page":"https://pixabay.com/photos/sun-4955067/","user":""},{"where":"1 Thessalonians 4, The Hope of Christ’s Coming","desc":"A candle beside a handwritten card of comfort","page":"https://pixabay.com/photos/condolences-4745530/","user":""},{"where":"1 Thessalonians 5, opening photo","desc":"City lights reflected in the water at night","page":"https://pixabay.com/photos/skyline-255116/","user":""},{"where":"1 Thessalonians 5, The Day of the Lord","desc":"Morning sunlight on daffodils and a teapot by a window","page":"https://pixabay.com/photos/daffodils-1316127/","user":""},{"where":"1 Thessalonians 5, The Day of the Lord","desc":"Suits of armor with helmets and breastplates","page":"https://pixabay.com/photos/knight-1514302/","user":""},{"where":"1 Thessalonians 5, The Day of the Lord","desc":"A child carefully building with colored blocks","page":"https://pixabay.com/photos/games-2801332/","user":""},{"where":"1 Thessalonians 5, Final Instructions","desc":"A mother helping her small child walk up the steps","page":"https://pixabay.com/photos/woman-7172255/","user":""},{"where":"1 Thessalonians 5, Final Instructions","desc":"Hands folded in prayer","page":"https://pixabay.com/photos/prayer-6764197/","user":""},{"where":"1 Thessalonians 5, Final Instructions","desc":"A thank-you card tied with a ribbon","page":"https://pixabay.com/photos/thank-you-card-6727479/","user":""}],"master":{"welcome":"Master Questions. Three questions go with you through the whole book. You will find them again at the end of every chapter, with a box for your response, and the Summary after 1 Thessalonians 5 reviews them for the whole book. Responses and highlights are kept on this device only.","after":2,"chapter":"Step back and look at 1 Thessalonians {n} as a whole.","items":[["head","HEAD","What was the historical and cultural context of the original readers? What did this passage mean to them? (Context can be hard to know for sure, but it is important and helpful to consider.)"],["heart","HEART","What does this passage reveal about who God is? How does my heart respond to who He is? Is my heart open to Him as He reveals Himself? Am I judging God?"],["action","ACTION","What actions is God impressing on me to take? What should I carry with me into the future from this book?"]]},"summary":{"img":null,"intro":"You have read all 5 chapters of 1 Thessalonians. This Summary looks back over the whole book through the three Master Questions. Read each review, then write your own response in the boxes at the end.","respond":"Now answer the Master Questions for the whole book of 1 Thessalonians.","parts":[["head","Here is what we can say about the people who first heard 1 Thessalonians.",[["A busy city","Thessalonica was the capital of the Roman province of Macedonia, a port on a major Roman road, in what is now northern Greece."],["A church born in trouble","Paul preached there only a short time before a mob drove him out, and the new believers kept suffering for their faith (2:2, 14; Acts 17:1–10)."],["Turned from idols","Most of the believers were Gentiles who “turned to God from idols” (1:9)."],["Questions about death","Some believers had died, and the church wondered what would happen to them when Jesus returned (4:13)."],["What the letter meant to them","Paul thanked God for their faith, love and hope, urged them to live holy lives, and comforted them with the hope of Jesus’ coming (1:3; 4:3, 18)."]],"Knowing their world helps you hear 1 Thessalonians as they did. Then ask what God is saying to you through it."],["heart","“For God didn’t appoint us to wrath, but to the obtaining of salvation through our Lord Jesus Christ” (5:9). Here is what 1 Thessalonians shows about who God is.",[["He loves and chooses","“brothers loved by God” (1:4)."],["He is living and true","“a living and true God” (1:9)."],["He rescues","“Jesus, who delivers us from the wrath to come” (1:10)."],["He calls us to his glory","“who calls you into his own Kingdom and glory” (2:12)."],["His word works in us","“the word of God, which also works in you who believe” (2:13)."],["He teaches love","“you yourselves are taught by God to love one another” (4:9)."],["He raises the dead","“even so God will bring with him those who have fallen asleep in Jesus” (4:14)."],["He is faithful","“He who calls you is faithful, who will also do it” (5:24)."]],"Am I judging God? Paul speaks of God’s wrath (1:10; 2:16), and he says the day of the Lord will bring “sudden destruction” on those who are not ready (5:3). These parts can be hard to accept. How does your heart respond to who God is? Is your heart open to him, or are you judging him?"],["action","1 Thessalonians calls believers to live holy lives while they wait for Jesus. Here are steps the letter impresses on its readers.",[["Please God","“how you ought to walk and to please God” (4:1)."],["Live a holy life","“For this is the will of God: your sanctification” (4:3)."],["Love more and more","“abound more and more” (4:10)."],["Work quietly","“make it your ambition to lead a quiet life” (4:11)."],["Comfort one another","“comfort one another with these words” (4:18)."],["Build each other up","“exhort one another, and build each other up” (5:11)."],["Rejoice and pray","“Always rejoice. Pray without ceasing” (5:16–17)."],["Give thanks","“In everything give thanks” (5:18)."]],"Carry this with you: “So we will be with the Lord forever” (4:17)."]]},"deeper":{"img":null,"intro":"Going Deeper is a short study guide to the whole of 1 Thessalonians. Use it after you finish reading, or alongside it, to see the big picture: who wrote it and when, the world of the church in Thessalonica, how the letter is built, the themes and emotions that run through it, and free websites for further study.","sections":[["overview","Author and book overview"],["history","Historical and cultural insights"],["chart","Chart of the book"],["themes","Major themes and emotions"],["resources","Free resources online"]],"overviewLead":"1 Thessalonians is one of Paul’s earliest letters. He had been forced to leave this young church after only a short time, and he was anxious about them. When Timothy brought good news of their faith and love, Paul wrote this warm letter of thanks and encouragement. He reminds them how the Good News came to them, urges them to live holy and loving lives, and comforts them with the hope of Jesus’ return.","overview":[["Author","Paul, with Silvanus (Silas) and Timothy (1:1)."],["Date","About A.D. 50–51, from Corinth, a few months after Paul left Thessalonica (3:6; Acts 18:5)."],["Place","Thessalonica, the capital of the Roman province of Macedonia, now Thessaloniki in northern Greece."],["First hearers","A young church of mostly Gentile believers, with some Jews and God-fearing Greeks (1:9; Acts 17:4)."],["Purpose","To thank God for the Thessalonians, to remind them of Paul’s honest ministry among them, to encourage holy living, and to answer their questions about believers who had died and about the day of the Lord (2:1–12; 4:3, 13; 5:1–2)."],["Key verses","1:3; 1:9–10; 2:13; 4:3; 4:13–18; 5:16–18; 5:23–24."],["How the book is built","Chapters 1–3: thanks for their faith and the story of Paul’s time with them. Chapters 4–5: how to live to please God, the hope of Christ’s coming, and final instructions."],["1 Thessalonians and Jesus","Every chapter ends by looking to Jesus’ coming (1:10; 2:19; 3:13; 4:16–17; 5:23). He died and rose again, and he will bring his people to be with him forever (4:14, 17)."]],"history":[["Thessalonica","Thessalonica was a large, wealthy port on the Via Egnatia, the main Roman road between Italy and the East. Many people and ideas passed through it."],["A hasty departure","Paul preached in the synagogue for three Sabbaths. Jealous opponents stirred up a mob, and the believers sent Paul away by night (Acts 17:1–10)."],["Working with his hands","Paul and his friends worked “night and day” so they would not be a burden (2:9). He probably made tents (Acts 18:3)."],["Idols everywhere","The city had temples to many gods, and the emperor was honored like a god. Turning to the living God could cost people their friends and their work (1:9)."],["Timothy’s visit","Unable to return, Paul sent Timothy from Athens to strengthen them, and Timothy came back with good news (3:1–6)."],["Grief in the ancient world","Many people in the Roman world believed death was the end. Paul tells believers they need not grieve like those “who have no hope” (4:13)."],["The Lord’s coming","Paul uses words that described a king’s visit to a city, when its people went out to meet him and welcome him in (4:15–17)."]],"chart":[["Faith, love and hope","1:1–10",1,10,"Paul thanks God for their faith and their turning from idols.","1:3","“work of faith and labor of love”"],["Paul’s ministry","2:1–16",2,16,"Paul was gentle like a mother and caring like a father.","2:8","“our own souls”"],["Longing to see them","2:17–3:13",2,17,"Paul sends Timothy and rejoices at his good news.","3:8","“if you stand fast in the Lord”"],["Pleasing God","4:1–12",4,12,"Holiness, love and a quiet life.","4:3","“your sanctification”"],["The Lord’s coming","4:13–18",4,6,"Comfort for those who grieve.","4:17","“with the Lord forever”"],["Children of the day","5:1–11",5,11,"Be awake and ready for the day of the Lord.","5:5","“children of light”"],["Final instructions","5:12–28",5,17,"Respect leaders, rejoice, pray and give thanks.","5:16","“Always rejoice”"]],"chartLead":"The whole book of 1 Thessalonians, drawn to scale by verses. Tap a color to open that part of the book.","chartLabel":"Chart of the book of 1 Thessalonians","ticks":[["1 Thessalonians 1",0],["2",22.47],["3",41.01],["4",58.43],["5",100]],"refHead":"Passage","refWord":"1 Thessalonians","roundsTitle":"The coming of the Lord in 1 Thessalonians","roundsHead":["Where","What Paul says","What it gives us","Key words"],"roundsEmph":[],"rounds":[["1:10","We wait for Jesus from heaven","Rescue","“to wait for his Son from heaven”"],["2:19","Believers will be Paul’s joy when Jesus comes","Joy","“our hope, or joy, or crown of rejoicing”"],["3:13","God makes hearts ready for that day","Holiness","“blameless in holiness”"],["4:16–17","The dead in Christ will rise, and we will meet the Lord","Comfort","“The dead in Christ will rise first”"],["5:2","The day comes without warning","Readiness","“like a thief in the night”"],["5:23","God keeps us whole until he comes","Peace","“preserved blameless”"]],"roundsNote":"Paul ends every chapter by pointing to Jesus’ return. For him this hope was not a puzzle to solve, but a comfort and a reason to live a holy life (4:18; 5:6).","themes":[["Faith, love and hope","“your work of faith and labor of love and perseverance of hope” (1:3)."],["Turning to God","“you turned to God from idols” (1:9)."],["God’s word at work","“the word of God, which also works in you who believe” (2:13)."],["Holiness","“For this is the will of God: your sanctification” (4:3)."],["Love for one another","“taught by God to love one another” (4:9)."],["Hope in the face of death","“so that you don’t grieve like the rest, who have no hope” (4:13)."],["Ready for the day","“let’s watch and be sober” (5:6)."],["Joy, prayer and thanks","“Always rejoice. Pray without ceasing. In everything give thanks” (5:16–18)."]],"emotionsTitle":"Emotions: joy, affection, grief and hope","emotionsLead":"1 Thessalonians is a warm, personal letter, as tender as a mother and as caring as a father. Paul shares his longing, his worry and his joy at good news, and he answers grief with hope. Follow these feelings through the letter, and let them help you bring your own feelings to God.","emotions":[["Thankfulness","1:2"],["Joy","1:6"],["Affliction","1:6"],["Gentleness","2:7"],["Affection","2:8"],["Longing","2:17"],["Anxiety","3:5"],["Comfort","3:7"],["Overflowing love","3:12"],["Grief","4:13"],["Hope","4:13"],["Encouragement","5:11"],["Peace","5:13"]],"resourcesLead":"These free websites can help you study 1 Thessalonians further. They are independent of Visual 1 Thessalonians, and you need an internet connection to open them.","resources":[["Blue Letter Bible: 1 Thessalonians with Greek word study","https://www.blueletterbible.org/kjv/1th/1/1/ss1/","Read 1 Thessalonians with Strong’s numbers linked to Greek definitions, plus cross-references and commentaries for every verse."],["Blue Letter Bible: Introduction to 1 Thessalonians","https://www.blueletterbible.org/esv-study-bible/new-testament/introductions/introduction-to-first-thessalonians.cfm","The ESV Global Study Bible’s introduction, with author, date, themes and an outline of the letter."],["Matthew Henry’s Commentary on 1 Thessalonians","https://www.biblegateway.com/resources/matthew-henry/1Thessalonians","A classic devotional commentary from the early 1700s, chapter by chapter."],["Enduring Word Commentary on 1 Thessalonians","https://enduringword.com/bible-commentary/1-thessalonians-1/","David Guzik’s verse-by-verse commentary, with video and audio teaching."],["BibleProject: 1 Thessalonians","https://bibleproject.com/explore/video/1-thessalonians/","A short animated overview of 1 Thessalonians and its flow of thought."]]},"stats":{"questions":51,"photos":31,"chapters":5}}</script>
+<script>
+(function () {
+  "use strict";
+  var BOOK = JSON.parse(document.getElementById("book-data").textContent);
+  var CH = BOOK.chapters;
+  var main = document.getElementById("main");
+
+  /* ---------- storage (one browser only) ---------- */
+  var KEY = "visual-1thessalonians.responses.v1";
+  var OLD_KEYS = [];
+  var PREF = "visual-1thessalonians.prefs.v1";
+  var IN_FRAME = (function () { try { return window.self !== window.top; } catch (e) { return true; } })();
+  var STANDALONE = window.navigator.standalone === true || (!!window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+  var IS_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (STANDALONE) document.documentElement.classList.add("standalone");
+  var SHARE_ICON = '<svg width="16" height="16" viewBox="0 0 16 16" aria-label="Share"><path d="M8 1.5v8M5 4.5l3-3 3 3M4.5 7H3.5v7h9V7h-1" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var store = null;
+  try { var t = "__vl"; window.localStorage.setItem(t, "1"); window.localStorage.removeItem(t); store = window.localStorage; } catch (e) { store = null; }
+  function readJSON(k) { if (!store) return {}; try { return JSON.parse(store.getItem(k) || "{}") || {}; } catch (e) { return {}; } }
+  function writeJSON(k, v) { if (!store) return false; try { store.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  if (store) OLD_KEYS.forEach(function (k) { try { store.removeItem(k); } catch (e) {} });
+  var responses = readJSON(KEY);
+  var prefs = readJSON(PREF);
+
+  /* ---------- indexes ---------- */
+  var QUESTIONS = [];
+  CH.forEach(function (c) {
+    c.sections = [];
+    c.questions = [];
+    c.blocks.forEach(function (b, i) {
+      b.domId = "c" + c.num + "-b" + i;
+      if (b.type === "h2") c.sections.push({ text: b.text, id: b.domId });
+      if (b.type === "q") { var q = { ch: c.num, id: b.id, field: b.field, text: b.text, domId: b.domId }; c.questions.push(q); QUESTIONS.push(q); }
+    });
+  });
+  var MQ = BOOK.master.items;
+  var MQFIELDS = [];
+  CH.forEach(function (c) {
+    c.mq = MQ.map(function (m) { var f = { ch: c.num, key: m[0], label: m[1], text: m[2], field: "mq" + c.num + "-" + m[0], domId: "c" + c.num + "-mq-" + m[0] }; MQFIELDS.push(f); return f; });
+  });
+  var SUMQ = MQ.map(function (m) { var f = { ch: "summary", key: m[0], label: m[1], text: m[2], field: "mqs-" + m[0], domId: "sum-" + m[0] }; MQFIELDS.push(f); return f; });
+  function answered(field) { return !!(responses[field] && responses[field].trim()); }
+  function mqAnswered() { return MQFIELDS.filter(function (q) { return answered(q.field); }).length; }
+  function answeredIn(c) { return c.questions.filter(function (q) { return answered(q.field); }).length; }
+  function totalAnswered() { return QUESTIONS.filter(function (q) { return answered(q.field); }).length; }
+
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+  function strip(h) { return String(h).replace(/<sup class="v">(\d+)<\/sup>/g, "$1").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">"); }
+  function img(src, w, h, alt, cls, eager) {
+    return '<img src="' + esc(src) + '" width="' + w + '" height="' + h + '" alt="' + esc(alt || "") + '"' +
+      (cls ? ' class="' + cls + '"' : "") + (eager ? "" : ' loading="lazy" decoding="async"') + ">";
+  }
+
+  /* ---------- chrome ---------- */
+  var chapgrid = document.getElementById("chapgrid");
+  var chapmenu = document.getElementById("chapmenu");
+  ["nav-deeper", "nav-summary"].forEach(function (id) { document.getElementById(id).addEventListener("click", function () { chapmenu.open = false; }); });
+  function renderChapGrid(current) {
+    chapgrid.innerHTML = CH.map(function (c) {
+      var a = answeredIn(c);
+      return '<a href="#ths-' + c.num + '"' + (current === c.num ? ' aria-current="page"' : "") + (a ? ' class="done"' : "") +
+        ' title="1 Thessalonians ' + c.num + (a ? " · " + a + " answered" : "") + '">' + c.num + "</a>";
+    }).join("");
+  }
+  function updateCount() { document.getElementById("resp-count").textContent = totalAnswered() + mqAnswered(); }
+  document.addEventListener("click", function (e) {
+    if (chapmenu.open && !chapmenu.contains(e.target)) chapmenu.open = false;
+  });
+  chapgrid.addEventListener("click", function () { chapmenu.open = false; });
+
+  /* ---------- search ---------- */
+  var SEARCH = [];
+  CH.forEach(function (c) {
+    var section = "";
+    c.blocks.forEach(function (b) {
+      if (b.type === "h2") { section = b.text; SEARCH.push({ ch: c.num, domId: b.domId, kind: "Heading", text: strip(b.text), section: section }); }
+      else if (b.type === "p") SEARCH.push({ ch: c.num, domId: b.domId, kind: "Text", text: strip(b.html), section: section });
+      else if (b.type === "poem") SEARCH.push({ ch: c.num, domId: b.domId, kind: "Text", text: strip(b.lines.join(" ")), section: section });
+      else if (b.type === "q") SEARCH.push({ ch: c.num, domId: b.domId, kind: "Question " + b.id, text: strip(b.text), section: section });
+    });
+  });
+  SEARCH.forEach(function (s) { s.lower = s.text.toLowerCase(); });
+  var searchBtn = document.getElementById("search-btn");
+  var searchbar = document.getElementById("searchbar");
+  var searchInput = document.getElementById("search-input");
+  var resultsEl = document.getElementById("results");
+  var noteEl = document.getElementById("results-note");
+  searchBtn.addEventListener("click", function () {
+    var open = searchbar.hidden;
+    searchbar.hidden = !open;
+    searchBtn.setAttribute("aria-expanded", String(open));
+    if (open) searchInput.focus();
+  });
+  function snippet(text, q) {
+    var i = text.toLowerCase().indexOf(q);
+    var start = Math.max(0, i - 70), end = Math.min(text.length, i + q.length + 110);
+    var s = (start > 0 ? "…" : "") + esc(text.slice(start, i)) + "<b>" + esc(text.slice(i, i + q.length)) + "</b>" + esc(text.slice(i + q.length, end)) + (end < text.length ? "…" : "");
+    return s;
+  }
+  var searchTimer;
+  searchInput.addEventListener("input", function () {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(runSearch, 120);
+  });
+  searchInput.addEventListener("keydown", function (e) { if (e.key === "Escape") { searchbar.hidden = true; searchBtn.setAttribute("aria-expanded", "false"); searchBtn.focus(); } });
+  function runSearch() {
+    var q = searchInput.value.trim().toLowerCase();
+    if (q.length < 2) { resultsEl.innerHTML = ""; noteEl.textContent = q ? "Type at least two letters." : ""; return; }
+    var hits = SEARCH.filter(function (s) { return s.lower.indexOf(q) !== -1; });
+    var shown = hits.slice(0, 60);
+    resultsEl.innerHTML = shown.map(function (h, i) {
+      return '<li><button type="button" data-i="' + i + '"><span class="ref">1 Thessalonians ' + h.ch + " · " + esc(h.kind) + (h.section && h.kind !== "Heading" ? " · " + esc(h.section) : "") + "</span>" + snippet(h.text, q) + "</button></li>";
+    }).join("");
+    noteEl.textContent = hits.length ? (hits.length > shown.length ? "Showing the first " + shown.length + " of " + hits.length + " matches." : hits.length + (hits.length === 1 ? " match." : " matches.")) : "No matches in 1 Thessalonians or the questions.";
+    resultsEl.onclick = function (e) {
+      var b = e.target.closest("button[data-i]"); if (!b) return;
+      var h = shown[+b.getAttribute("data-i")];
+      searchbar.hidden = true; searchBtn.setAttribute("aria-expanded", "false");
+      goTo(h.ch, h.domId);
+    };
+  }
+
+  /* ---------- navigation ---------- */
+  var pendingTarget = null;
+  function goTo(ch, domId) {
+    pendingTarget = domId;
+    var want = ch === "summary" ? "#summary" : "#ths-" + ch;
+    if (location.hash === want) { scrollToTarget(); } else { location.hash = want; }
+  }
+  function scrollToTarget() {
+    if (!pendingTarget) return;
+    var el = document.getElementById(pendingTarget);
+    pendingTarget = null;
+    if (!el) return;
+    el.scrollIntoView({ block: "start" });
+    var ta = el.querySelector && el.querySelector("textarea");
+    if (ta) ta.focus({ preventScroll: true });
+    try {
+      var soft = getComputedStyle(document.documentElement).getPropertyValue("--teal-soft").trim();
+      if (el.animate && soft && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.animate([{ backgroundColor: soft }, { backgroundColor: "transparent" }], { duration: 1600 });
+    } catch (e) {}
+  }
+
+  function setNav(view) {
+    document.getElementById("nav-discussion").toggleAttribute("aria-current", false);
+    document.getElementById("nav-responses").toggleAttribute("aria-current", false);
+    if (view === "discussion") document.getElementById("nav-discussion").setAttribute("aria-current", "page");
+    if (view === "responses") document.getElementById("nav-responses").setAttribute("aria-current", "page");
+    ["deeper", "summary"].forEach(function (v) { var el = document.getElementById("nav-" + v); if (view === v) el.setAttribute("aria-current", "page"); else el.removeAttribute("aria-current"); });
+  }
+
+  var visits = 0, currentChapter = 0, resume = false;
+  var backBtn = document.getElementById("back-btn");
+  backBtn.addEventListener("click", function () {
+    if (visits > 1) { visits -= 2; history.back(); } else { location.hash = "#home"; }
+  });
+  function route() {
+    var h = location.hash.replace(/^#/, "");
+    var m = /^ths-(\d+)$/.exec(h);
+    visits++;
+    chapmenu.open = false;
+    hideBar();
+    currentChapter = 0;
+    backBtn.hidden = !(h && h !== "home");
+    if (m && +m[1] >= 1 && +m[1] <= CH.length) { currentChapter = +m[1]; renderChapter(+m[1]); setNav("chapter"); }
+    else if (h === "credits") { renderCredits(); setNav("credits"); renderChapGrid(0); document.title = "Photo credits · Visual 1 Thessalonians"; }
+    else if (h === "install") { renderInstall(); setNav("install"); renderChapGrid(0); document.title = "Install · Visual 1 Thessalonians"; }
+    else if (h === "responses") { renderResponses(); setNav("responses"); renderChapGrid(0); document.title = "My responses · Visual 1 Thessalonians"; }
+    else if (h === "summary") { renderSummary(); setNav("summary"); renderChapGrid(0); document.title = "Summary · Visual 1 Thessalonians"; }
+    else if (h === "deeper" || h === "deeper-resources") { if (h === "deeper-resources") pendingTarget = "dg-resources"; renderDeeper(); setNav("deeper"); renderChapGrid(0); document.title = "Going Deeper · Visual 1 Thessalonians"; }
+    else if (h === "discussion") { renderDiscussion(); setNav("discussion"); renderChapGrid(0); document.title = "Group discussion guide · Visual 1 Thessalonians"; }
+    else { renderHome(); setNav("home"); renderChapGrid(0); document.title = "Visual 1 Thessalonians"; }
+    updateCount();
+    if (pendingTarget) { requestAnimationFrame(scrollToTarget); }
+    else if (resume && currentChapter && prefs.pos && prefs.pos.ch === currentChapter) { window.scrollTo(0, prefs.pos.y); }
+    else { window.scrollTo(0, 0); }
+    resume = false;
+  }
+  // remember the reading position so "Continue" returns to the same place
+  var posTimer;
+  window.addEventListener("scroll", function () {
+    if (!currentChapter) return;
+    clearTimeout(posTimer);
+    posTimer = setTimeout(function () {
+      if (!currentChapter) return;
+      prefs.pos = { ch: currentChapter, y: Math.round(window.scrollY) };
+      writeJSON(PREF, prefs);
+    }, 400);
+  }, { passive: true });
+  window.addEventListener("hashchange", route);
+
+  /* ---------- home ---------- */
+  function renderHome() {
+    var s = BOOK.stats;
+    var last = prefs.lastChapter;
+    var done = totalAnswered();
+    var cards = CH.map(function (c) {
+      var a = answeredIn(c);
+      var secs = c.sections.slice(0, 3).map(function (x) { return "<li>" + x.text + "</li>"; }).join("");
+      var more = c.sections.length > 3 ? '<li>+ ' + (c.sections.length - 3) + " more</li>" : "";
+      return '<a class="card" href="#ths-' + c.num + '">' +
+        '<div class="card-img">' + img(c.hero.src, c.hero.w, c.hero.h, "") + '<div class="card-num">1 THESSALONIANS <b>' + c.num + "</b></div></div>" +
+        '<div class="card-body"><ul>' + secs + more + "</ul>" +
+        '<div class="card-meta"><span class="pill' + (a ? " on" : "") + '">' + (a ? a + " of " : "") + c.questions.length + " questions" + (a ? " answered" : "") + "</span></div></div></a>";
+    }).join("");
+    var showInstall = IS_IOS && !STANDALONE && !IN_FRAME && !prefs.hideInstall;
+    main.innerHTML =
+      '<div class="wrap">' +
+      (showInstall ? '<div class="install-card" id="install-card"><div><strong>Put Visual 1 Thessalonians on your Home Screen</strong><p>In Safari, tap Share ' + SHARE_ICON + ', then <b>Add to Home Screen</b>. It opens like an app and works without an internet connection. <a href="#install">More help</a></p></div><button type="button" id="install-dismiss">Not now</button></div>' : "") +
+      '<section class="cover">' +
+        img(BOOK.cover.src, BOOK.cover.w, BOOK.cover.h, BOOK.coverAlt, "cover-img", true) +
+        "<div>" +
+          '<p class="eyebrow">A visual journey through 1 Thessalonians</p>' +
+          "<h1>Visual 1 Thessalonians</h1>" +
+          '<p class="lede">1 Thessalonians in the World English Bible, paired with photographs and questions that link life and Scripture.</p>' +
+          '<ul class="stats"><li><strong>' + s.chapters + "</strong>chapters</li><li><strong>" + s.photos + "</strong>photographs</li><li><strong>" + s.questions + "</strong>reflection questions</li></ul>" +
+          '<div class="actions">' +
+            (last && (last > 1 || (prefs.pos && prefs.pos.y > 400)) ? '<a class="btn" id="continue-btn" href="#ths-' + last + '">Continue with 1 Thessalonians ' + last + "</a>" + (last > 1 ? '<a class="btn ghost" href="#ths-1">Start at 1 Thessalonians 1</a>' : "") : '<a class="btn" href="#ths-1">Begin reading 1 Thessalonians 1</a>') +
+            '<a class="btn ghost" href="#discussion">Group discussion guide</a>' +
+          "</div>" +
+          '<p class="progress-line">' + (done ? "You have answered " + done + " of " + s.questions + " questions. Your responses stay on this device." : "Write your responses under each question as you read. They stay on this device.") + "</p>" +
+        "</div>" +
+      "</section>" +
+      '<section class="welcome" aria-labelledby="welcome-h">' +
+        '<div><h2 id="welcome-h">Welcome to Visual 1 Thessalonians</h2>' + BOOK.welcome.map(function (p, i) { return "<p>" + p.replace("Going Deeper", '<a href="#deeper">Going Deeper</a>').replace("The Summary", 'The <a href="#summary">Summary</a>') + "</p>" + (i === BOOK.master.after ? mqWelcome() : ""); }).join("") + "</div>" +
+        '<div class="strips">' + BOOK.strips.map(function (x) { return img(x.src, x.w, x.h, ""); }).join("") + "</div>" +
+      "</section>" +
+      '<section class="chapters" aria-labelledby="chapters-h">' +
+        '<div class="section-head"><h2 id="chapters-h">The chapters</h2><p>Each chapter opens with a photograph, then sets the text beside images and questions.</p></div>' +
+        '<div class="cards">' + cards + summaryCard() + deeperCard() + "</div>" +
+      "</section>" +
+      '<section class="feature">' +
+        '<a class="tile" href="#discussion"><h3>Ideas for group discussions</h3><p>Ten kinds of image-based questions to help you lead a group or craft your own.</p></a>' +
+        '<a class="tile" href="#responses"><h3>My responses</h3><p>Everything you have written, gathered by chapter. Copy it all in one step.</p></a>' +
+      "</section>" +
+      '<section class="about" aria-labelledby="about-h">' +
+        "<div>" +
+          '<h2 id="about-h">About Visual 1 Thessalonians</h2><h3>Scripture, photographs and credits</h3>' +
+          "<p>Visual 1 Thessalonians follows the pattern of each book within the Visual Bible Project: the full text of a book of the Bible set beside photographs and questions that link life and Scripture.</p>" +
+          '<p>Scripture is from the World English Bible (WEB), a public-domain modern English translation. Section headings and reflection questions were written for Visual 1 Thessalonians.</p>' +
+          '<p>Photographs are from <a href="https://pixabay.com">Pixabay</a>, used under the Pixabay Content License. <a href="#credits">See the photo credits</a>.</p>' +
+          '<p>Prepared by Ralph C. Ennis, <a href="https://www.ralphennis.com">www.ralphennis.com</a>, using artificial intelligence.</p>' +
+          '<div class="ai-note"><h3>AI Disclaimer</h3>' +
+          "<p>Artificial intelligence can increase efficiency and provide useful expertise, but it is not fully reliable. Do not trust it uncritically. Like a frog in slowly heating water, users can gradually accept AI outputs without noticing growing errors, dependence, deception or manipulation.</p>" +
+          "<p>When using AI with Biblical resources, be especially careful. AI can misinterpret Scripture or introduce subtle inaccuracies. Always check its results against the Bible itself and maintain your own discernment. AI is only a tool; responsibility for discerning truth remains with the user.</p>" +
+          '<p class="verse-quote">“But solid food is for those who are full grown, who by reason of use have their senses exercised to discern good and evil.” — Hebrews 5:14 (WEB)</p></div>' +
+        "</div>" +
+        '<div class="about-imgs">' + BOOK.strips.map(function (x) { return img(x.src, x.w, x.h, ""); }).join("") + "</div>" +
+      "</section>" +
+      "</div>";
+  }
+
+  /* ---------- master questions ---------- */
+  function mqBlock(f, kind) {
+    var tid = "r-" + f.field;
+    return '<section class="q mq-q" id="' + f.domId + '" aria-labelledby="' + tid + '-label">' +
+      '<p class="q-num" id="' + tid + '-label">' + kind + " · " + f.label + "</p>" +
+      '<p class="q-text"><b>' + f.label + ":</b> " + f.text + "</p>" +
+      '<label class="sr-only" for="' + tid + '">Your response to the ' + f.label.toLowerCase() + " Master Question</label>" +
+      '<textarea id="' + tid + '" data-field="' + f.field + '" placeholder="Write your response…" rows="4">' + esc(responses[f.field] || "") + "</textarea>" +
+      '<p class="q-status" aria-live="polite"></p></section>';
+  }
+  function mqWelcome() {
+    var mw = BOOK.master;
+    return '<div class="mq-box" id="master-questions"><h3>Master Questions</h3><p>' + mw.welcome.replace(/^Master Questions\. /, "").replace("the Summary", 'the <a href="#summary">Summary</a>') + "</p>" +
+      '<ul class="mq-list">' + MQ.map(function (m) { return "<li><b>" + m[1] + ":</b> " + m[2] + "</li>"; }).join("") + "</ul></div>";
+  }
+  function bindSave(onSaved) {
+    main.querySelectorAll(".q textarea").forEach(function (ta) {
+      autosize(ta);
+      var timer;
+      ta.addEventListener("input", function () {
+        autosize(ta);
+        var status = ta.parentNode.querySelector(".q-status");
+        status.textContent = "Saving…";
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          var v = ta.value;
+          if (v.trim()) responses[ta.getAttribute("data-field")] = v; else delete responses[ta.getAttribute("data-field")];
+          var ok = writeJSON(KEY, responses);
+          status.textContent = ok ? "Saved in this browser" : "Not saved: this browser blocks storage. Copy your text before leaving.";
+          if (onSaved) onSaved();
+          updateCount();
+        }, 450);
+      });
+    });
+  }
+
+  /* ---------- chapter ---------- */
+  var observer = null;
+  function renderChapter(n) {
+    var c = CH[n - 1];
+    prefs.lastChapter = n; writeJSON(PREF, prefs);
+    document.title = "1 Thessalonians " + n + " · Visual 1 Thessalonians";
+    renderChapGrid(n);
+    var html = [];
+    c.blocks.forEach(function (b) {
+      if (b.type === "h2") html.push('<h2 id="' + b.domId + '">' + b.text + "</h2>");
+      else if (b.type === "p") html.push('<p id="' + b.domId + '">' + b.html + "</p>");
+      else if (b.type === "poem") html.push('<div class="poem" id="' + b.domId + '">' + b.lines.map(function (l) { return '<span class="l">' + l + "</span>"; }).join("") + "</div>");
+      else if (b.type === "img") html.push('<figure class="photo' + (b.h > b.w * 1.15 ? " portrait" : "") + '" id="' + b.domId + '">' + img(b.src, b.w, b.h, b.alt || "") + "</figure>");
+      else if (b.type === "q") {
+        var tid = "r-" + b.field;
+        html.push('<section class="q" id="' + b.domId + '" aria-labelledby="' + tid + '-label">' +
+          '<p class="q-num" id="' + tid + '-label">Reflect ' + esc(b.id) + "</p>" +
+          '<p class="q-text">' + b.text + "</p>" +
+          '<label class="sr-only" for="' + tid + '">Your response to question ' + esc(b.id) + "</label>" +
+          '<textarea id="' + tid + '" data-field="' + b.field + '" placeholder="Write your response…" rows="3">' + esc(responses[b.field] || "") + "</textarea>" +
+          '<p class="q-status" aria-live="polite"></p></section>');
+      }
+    });
+    html.push('<h2 class="mq" id="c' + n + '-mq">Master Questions</h2><p class="mq-lead">' + BOOK.master.chapter.replace("{n}", n) + "</p>" +
+      c.mq.map(function (f) { return mqBlock(f, "Master Question"); }).join(""));
+    var secList = c.sections.map(function (s) { return '<li><button type="button" data-target="' + s.id + '">' + s.text + "</button></li>"; }).join("") +
+      '<li><button type="button" data-target="c' + n + '-mq">Master Questions</button></li>';
+    var a = answeredIn(c);
+    var prev = n > 1 ? CH[n - 2] : null, next = n < CH.length ? CH[n] : null;
+    var pager = '<nav class="pager" aria-label="Chapters">' +
+      (prev ? '<a class="prev" href="#ths-' + prev.num + '"><small>← Previous</small><strong>1 Thessalonians ' + prev.num + "</strong></a>" : "") +
+      (next ? '<a class="next" href="#ths-' + next.num + '"><small>Next →</small><strong>1 Thessalonians ' + next.num + "</strong></a>" : '<a class="next" href="#summary"><small>You have finished 1 Thessalonians · Next →</small><strong>Summary</strong></a>') +
+      "</nav>";
+    main.innerHTML =
+      '<div class="wrap">' +
+      '<figure class="hero">' + img(c.hero.src, c.hero.w, c.hero.h, c.hero.alt || ("Opening photograph for 1 Thessalonians " + n), "", true) +
+        '<figcaption class="band"><span class="band-title"><span class="lk">1 THESSALONIANS</span><span class="num">' + n + "</span></span>" +
+        '<span class="meta">' + c.sections.length + (c.sections.length === 1 ? " section" : " sections") + "<br>" + c.questions.length + " reflection questions</span></figcaption></figure>" +
+      '<div class="chapter-grid">' +
+        '<aside class="guide" aria-label="In this chapter">' +
+          "<h2>In 1 Thessalonians " + n + "</h2><ol id=\"guide-list\">" + secList + "</ol>" +
+          '<p class="tally" id="tally">' + a + " of " + c.questions.length + " questions answered</p>" +
+          (store ? "" : '<p class="tally">This browser is not saving responses. Copy them from My responses before you leave.</p>') +
+          "<h2>Highlights</h2><div class=\"hl-tools\"></div>" +
+          studyLinks(n, false) +
+        "</aside>" +
+        '<article class="reader" aria-label="1 Thessalonians ' + n + '">' +
+          '<details class="guide-mobile"><summary>In 1 Thessalonians ' + n + " · " + c.sections.length + (c.sections.length === 1 ? " section" : " sections") + "</summary><ol>" + secList + '</ol><div class="hl-tools"></div>' + studyLinks(n, true) + '</details>' +
+          '<aside class="prayer" aria-label="Prayer before reading 1 Thessalonians ' + n + '"><p class="prayer-label">A prayer before reading</p><p class="prayer-text">' + c.prayer + "</p></aside>" +
+          html.join("") +
+          pager +
+        "</article>" +
+      "</div></div>";
+
+    main.querySelectorAll("button[data-target]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var el = document.getElementById(b.getAttribute("data-target"));
+        if (el) el.scrollIntoView({ block: "start" });
+        var d = main.querySelector(".guide-mobile"); if (d) d.open = false;
+      });
+    });
+    main.querySelectorAll(".q textarea").forEach(function (ta) {
+      autosize(ta);
+      var timer;
+      ta.addEventListener("input", function () {
+        autosize(ta);
+        var status = ta.parentNode.querySelector(".q-status");
+        status.textContent = "Saving…";
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          var v = ta.value;
+          if (v.trim()) responses[ta.getAttribute("data-field")] = v; else delete responses[ta.getAttribute("data-field")];
+          var ok = writeJSON(KEY, responses);
+          status.textContent = ok ? "Saved in this browser" : "Not saved: this browser blocks storage. Copy your text before leaving.";
+          document.getElementById("tally").textContent = answeredIn(c) + " of " + c.questions.length + " questions answered";
+          updateCount(); renderChapGrid(n);
+        }, 450);
+      });
+    });
+    // highlight current section in guide
+    if (observer) observer.disconnect();
+    if ("IntersectionObserver" in window) {
+      var buttons = main.querySelectorAll(".guide button[data-target]");
+      observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) {
+            buttons.forEach(function (b) { b.classList.toggle("active", b.getAttribute("data-target") === en.target.id); });
+          }
+        });
+      }, { rootMargin: "-80px 0px -70% 0px" });
+      main.querySelectorAll(".reader h2").forEach(function (h) { observer.observe(h); });
+    }
+    applyHL();
+    maybeHlTip();
+  }
+  // links below Highlights: Blue Letter Bible (ESV) at verse 1 of this chapter, and Going Deeper's free resources
+  function studyLinks(n, mobile) {
+    var h = mobile ? "h3" : "h2";
+    return '<div class="study-links"><' + h + '>Study further</' + h + '><ul>' +
+      '<li><a href="https://www.blueletterbible.org/esv/1th/' + n + '/1/" target="_blank" rel="noopener">1 Thessalonians ' + n + ':1 in the ESV<small>Blue Letter Bible ↗</small></a></li>' +
+      '<li><a href="#deeper-resources">Free resources online<small>Going Deeper</small></a></li>' +
+      "</ul></div>";
+  }
+  function autosize(ta) {
+    ta.style.height = "auto";
+    ta.style.height = Math.max(96, ta.scrollHeight + 2) + "px";
+  }
+
+  /* ---------- responses ---------- */
+  function responsesText() {
+    var lines = ["Visual 1 Thessalonians · My responses", ""];
+    CH.forEach(function (c) {
+      var qs = c.questions.filter(function (q) { return answered(q.field); });
+      var ms = c.mq.filter(function (f) { return answered(f.field); });
+      if (!qs.length && !ms.length) return;
+      lines.push("1 THESSALONIANS " + c.num);
+      qs.forEach(function (q) {
+        lines.push(q.id + "  " + strip(q.text));
+        lines.push(responses[q.field].trim());
+        lines.push("");
+      });
+      ms.forEach(function (f) {
+        lines.push("Master Question · " + f.label + "  " + strip(f.text));
+        lines.push(responses[f.field].trim());
+        lines.push("");
+      });
+    });
+    var ss = SUMQ.filter(function (f) { return answered(f.field); });
+    if (ss.length) {
+      lines.push("SUMMARY");
+      ss.forEach(function (f) {
+        lines.push("Master Question · " + f.label + "  " + strip(f.text));
+        lines.push(responses[f.field].trim());
+        lines.push("");
+      });
+    }
+    return lines.join("\n");
+  }
+  function renderResponses() {
+    var done = totalAnswered();
+    var mqHTML = function (f) {
+      return '<div class="answer"><p class="q-num">' + (f.ch === "summary" ? "Summary" : "Master Question") + " · " + f.label + '</p><p class="q-text">' + f.text + '</p><p class="text">' + esc(responses[f.field].trim()) + '</p>' +
+        '<button type="button" class="link" data-ch="' + f.ch + '" data-target="' + f.domId + '">Edit in ' + (f.ch === "summary" ? "the Summary" : "1 Thessalonians " + f.ch) + "</button></div>";
+    };
+    var groups = CH.map(function (c) {
+      var qs = c.questions.filter(function (q) { return answered(q.field); });
+      var ms = c.mq.filter(function (f) { return answered(f.field); });
+      if (!qs.length && !ms.length) return "";
+      return '<section class="group"><h2>1 Thessalonians ' + c.num + ' <a href="#ths-' + c.num + '">Open chapter</a></h2>' +
+        qs.map(function (q) {
+          return '<div class="answer"><p class="q-num">Reflect ' + esc(q.id) + '</p><p class="q-text">' + q.text + '</p><p class="text">' + esc(responses[q.field].trim()) + '</p>' +
+            '<button type="button" class="link" data-ch="' + q.ch + '" data-target="' + q.domId + '">Edit in 1 Thessalonians ' + q.ch + "</button></div>";
+        }).join("") + ms.map(mqHTML).join("") + "</section>";
+    }).join("");
+    var ss = SUMQ.filter(function (f) { return answered(f.field); });
+    if (ss.length) groups += '<section class="group"><h2>Summary <a href="#summary">Open Summary</a></h2>' + ss.map(mqHTML).join("") + "</section>";
+    var mdone = mqAnswered();
+    main.innerHTML =
+      '<div class="page">' +
+      '<p class="eyebrow">Visual 1 Thessalonians</p><h1>My responses</h1>' +
+      '<p class="lede">' + (done ? "You have answered " + done + " of " + BOOK.stats.questions + " questions. " : "") + (mdone ? "You have written " + mdone + " Master Question response" + (mdone === 1 ? "" : "s") + ". " : "") + "Responses and highlights are kept on this device only. Copy or share your responses to keep a record or move them elsewhere.</p>" +
+      '<div class="toolbar"><button class="btn" type="button" id="copy-all"' + (done || mdone ? "" : " disabled") + '>Copy all responses</button>' +
+      (canShare() ? '<button class="btn ghost" type="button" id="share-all"' + (done || mdone ? "" : " disabled") + ">Share…</button>" : "") +
+      '<span class="note" id="copy-note" aria-live="polite"></span></div>' +
+      '<div class="copybox" id="copybox" hidden><label for="copytext" class="results-note">Select all of this text and copy it:</label><textarea id="copytext" readonly></textarea></div>' +
+      (groups || '<p class="empty">No responses yet. Open a chapter, read, and write under any question that speaks to you.</p>') +
+      hlReviewHTML() +
+      "</div>";
+    main.querySelectorAll("button[data-target]").forEach(function (b) {
+      b.addEventListener("click", function () { var ch = b.getAttribute("data-ch"); goTo(ch === "summary" ? ch : +ch, b.getAttribute("data-target")); });
+    });
+    var shareBtn = document.getElementById("share-all");
+    if (shareBtn) shareBtn.addEventListener("click", function () {
+      try {
+        navigator.share({ title: "Visual 1 Thessalonians · My responses", text: responsesText() }).catch(function () {});
+      } catch (e) {}
+    });
+    var copyBtn = document.getElementById("copy-all");
+    copyBtn.addEventListener("click", function () {
+      var text = responsesText();
+      var note = document.getElementById("copy-note");
+      function fallback() {
+        var box = document.getElementById("copybox"); box.hidden = false;
+        var ta = document.getElementById("copytext"); ta.value = text; ta.focus(); ta.select();
+        note.textContent = "Your browser blocked copying, so the text is shown below.";
+      }
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () { note.textContent = "Copied " + (totalAnswered() + mqAnswered()) + " responses."; }, fallback);
+        } else fallback();
+      } catch (e) { fallback(); }
+    });
+  }
+
+  /* ---------- discussion ---------- */
+  function renderDiscussion() {
+    var d = BOOK.discussion;
+    main.innerHTML =
+      '<div class="page">' +
+      '<p class="eyebrow">Ideas for group discussions</p><h1>Asking image-based questions</h1>' +
+      '<p class="lede">' + esc(d.intro) + "</p>" +
+      '<ol class="types">' + d.types.map(function (t) {
+        return "<li><h2>" + esc(t[0]) + (t[1] ? " <span>(" + esc(t[1]) + ")</span>" : "") + "</h2><ol>" +
+          t[2].map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ol></li>";
+      }).join("") + "</ol>" +
+      '<nav class="pager" aria-label="Continue"><a href="#ths-1"><small>Read</small><strong>1 Thessalonians 1</strong></a><a class="next" href="#responses"><small>Review</small><strong>My responses</strong></a></nav>' +
+      "</div>";
+  }
+
+  function canShare() { return !IN_FRAME && !!navigator.share; }
+
+  /* ---------- summary ---------- */
+  function summaryCard() {
+    var sm = BOOK.summary, a = SUMQ.filter(function (f) { return answered(f.field); }).length;
+    return '<a class="card summary-card" href="#summary">' +
+      '<div class="card-img">' + (sm.img ? img(sm.img.src, sm.img.w, sm.img.h, "") : '<div class="card-art" aria-hidden="true"><span class="big">Head · Heart · Action</span><span>The whole book in review</span></div>') + '<div class="card-num">SUMMARY</div></div>' +
+      '<div class="card-body"><ul><li>The Master Questions for all of 1 Thessalonians</li><li>Head: the first readers</li><li>Heart: who God is</li><li>Action: what to carry forward</li></ul>' +
+      '<div class="card-meta"><span class="pill' + (a ? " on" : "") + '">' + (a ? a + " of 3 answered" : "After 1 Thessalonians 5") + "</span></div></div></a>";
+  }
+  function renderSummary() {
+    var sm = BOOK.summary;
+    var label = {}; MQ.forEach(function (m) { label[m[0]] = m; });
+    var name = { head: "Head", heart: "Heart", action: "Action" };
+    var toc = sm.parts.map(function (p) { return '<button type="button" data-target="sm-' + p[0] + '">' + name[p[0]] + "</button>"; }).join("") +
+      '<button type="button" data-target="sm-respond">Your responses</button>';
+    var parts = sm.parts.map(function (p) {
+      var m = label[p[0]];
+      return '<section class="sm-part" id="sm-' + p[0] + '"><h2>' + name[p[0]] + "</h2>" +
+        '<p class="sm-q"><b>' + m[1] + ":</b> " + m[2] + "</p>" +
+        "<p>" + p[1] + '</p><ul class="dg-list">' + p[2].map(function (it) { return "<li><strong>" + it[0] + "</strong>" + it[1] + "</li>"; }).join("") + "</ul>" +
+        (p[3] ? '<p class="sm-close">' + p[3] + "</p>" : "") + "</section>";
+    }).join("");
+    main.innerHTML =
+      '<div class="page summary">' +
+      (sm.img ? '<figure class="deeper-hero">' + img(sm.img.src, sm.img.w, sm.img.h, sm.img.alt, "", true) + "</figure>" : '<div class="text-hero" aria-hidden="true"><span>Head</span><span>Heart</span><span>Action</span></div>') +
+      '<p class="eyebrow">After 1 Thessalonians 5</p><h1>Summary</h1>' +
+      '<p class="lede">' + sm.intro + "</p>" +
+      '<nav class="deeper-toc" aria-label="Summary sections">' + toc + "</nav>" +
+      parts +
+      '<section class="sm-respond" id="sm-respond"><h2>Your responses</h2><p>' + sm.respond + "</p>" +
+        SUMQ.map(function (f) { return mqBlock(f, "Summary"); }).join("") + "</section>" +
+      '<nav class="pager" aria-label="Continue"><a href="#ths-5"><small>← Back to</small><strong>1 Thessalonians 5</strong></a><a class="next" href="#deeper"><small>Next →</small><strong>Going Deeper</strong></a></nav>' +
+      "</div>";
+    main.querySelector(".deeper-toc").addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-target]");
+      if (!b) return;
+      var el = document.getElementById(b.getAttribute("data-target"));
+      if (el) el.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    });
+    bindSave(null);
+  }
+
+  /* ---------- going deeper ---------- */
+  var DG_COLORS = ["#0F6B6F", "#7A5C99", "#C8963E", "#5B8E7D", "#B5553C", "#3E7CB1", "#2F4858", "#8A9A5B", "#9C4F6E", "#6B6F2F"];
+  function deeperCard() {
+    var dp = BOOK.deeper;
+    return '<a class="card deeper-card" href="#deeper">' +
+      '<div class="card-img">' + (dp.img ? img(dp.img.src, dp.img.w, dp.img.h, "") : '<div class="card-art" aria-hidden="true"><span class="big">Study guide</span><span>Overview · History · Chart · Themes · Resources</span></div>') + '<div class="card-num">GOING DEEPER</div></div>' +
+      '<div class="card-body"><ul><li>A short study guide to 1 Thessalonians</li>' +
+      dp.sections.map(function (s) { return "<li>" + s[1] + "</li>"; }).join("") + "</ul>" +
+      '<div class="card-meta"><span class="pill">After 1 Thessalonians 5</span></div></div></a>';
+  }
+  function renderDeeper() {
+    var dp = BOOK.deeper;
+    var toc = dp.sections.map(function (s) { return '<button type="button" data-target="dg-' + s[0] + '">' + s[1] + "</button>"; }).join("");
+    var title = {}; dp.sections.forEach(function (s) { title[s[0]] = s[1]; });
+    var facts = dp.overview.map(function (f) { return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("");
+    var hist = dp.history.map(function (f) { return "<li><strong>" + f[0] + "</strong>" + f[1] + "</li>"; }).join("");
+    var bar = dp.chart.map(function (r, i) {
+      return '<a href="#ths-' + r[2] + '" style="flex:' + r[3] + ";background:" + DG_COLORS[i] + '" title="' + r[0] + ", " + r[1] + '" aria-label="' + r[0] + ", " + r[1] + '"></a>';
+    }).join("");
+    var rows = dp.chart.map(function (r, i) {
+      return '<tr><td class="sec"><span class="dg-sw" style="background:' + DG_COLORS[i] + '"></span>' + r[0] + "</td>" +
+        '<td class="chs" data-l="' + dp.refWord + '"><a href="#ths-' + r[2] + '">' + r[1] + "</a></td><td>" + r[4] + '<span class="kv">' + r[5] + " " + r[6] + "</span></td></tr>";
+    }).join("");
+    var rhead = "<tr>" + dp.roundsHead.map(function (h, i) { return "<th" + (dp.roundsEmph.indexOf(i) >= 0 ? ' class="job"' : "") + ">" + h + "</th>"; }).join("") + "</tr>";
+    var rrows = dp.rounds.map(function (r) {
+      return "<tr>" + r.map(function (c, i) {
+        if (i === 0) return "<td>" + c + "</td>";
+        var first = parseInt(c, 10);
+        return "<td" + (dp.roundsEmph.indexOf(i) >= 0 ? ' class="job"' : "") + ">" + (first ? '<a href="#ths-' + first + '">' + c + "</a>" : c) + "</td>";
+      }).join("") + "</tr>";
+    }).join("");
+    var themes = dp.themes.map(function (f) { return "<div><h4>" + f[0] + "</h4><p>" + f[1] + "</p></div>"; }).join("");
+    var journey = dp.emotions.map(function (e, i) {
+      return (i ? '<li class="arr" aria-hidden="true">→</li>' : "") + "<li>" + e[0] + "<span>" + e[1] + "</span></li>";
+    }).join("");
+    var res = dp.resources.map(function (r) {
+      var host = r[1].replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "");
+      return '<li><a href="' + r[1] + '" target="_blank" rel="noopener">' + r[0] + "</a><p>" + r[2] + "</p><small>" + host + "</small></li>";
+    }).join("");
+    main.innerHTML =
+      '<div class="page deeper">' +
+      (dp.img ? '<figure class="deeper-hero">' + img(dp.img.src, dp.img.w, dp.img.h, dp.img.alt, "", true) + "</figure>" : '<div class="text-hero" aria-hidden="true">' + dp.sections.map(function (s) { return "<span>" + s[1] + "</span>"; }).join("") + "</div>") +
+      '<p class="eyebrow">After 1 Thessalonians 5</p><h1>Going Deeper</h1>' +
+      '<p class="lede">' + dp.intro + "</p>" +
+      '<nav class="deeper-toc" aria-label="Going Deeper sections">' + toc + "</nav>" +
+      '<section class="dg" id="dg-overview"><h2>' + title.overview + "</h2><p>" + dp.overviewLead + '</p><dl class="dg-facts">' + facts + "</dl></section>" +
+      '<section class="dg" id="dg-history"><h2>' + title.history + '</h2><ul class="dg-list">' + hist + "</ul></section>" +
+      '<section class="dg" id="dg-chart"><h2>' + title.chart + "</h2>" +
+        "<p>" + dp.chartLead + "</p>" +
+        '<div class="dg-bar" role="group" aria-label="' + dp.chartLabel + '">' + bar + "</div>" +
+        '<div class="dg-scale" aria-hidden="true">' + dp.ticks.map(function (k, i) { return '<span style="left:' + k[1] + '%">' + k[0] + "</span>"; }).join("") + "</div>" +
+        '<table class="dg-table"><thead><tr><th>Section</th><th>' + dp.refHead + '</th><th>What happens · key verse</th></tr></thead><tbody>' + rows + "</tbody></table>" +
+        "<h3>" + dp.roundsTitle + "</h3>" +
+        '<table class="dg-rounds"><thead>' + rhead + "</thead><tbody>" + rrows + "</tbody></table>" +
+        '<p class="dg-note">' + dp.roundsNote + "</p></section>" +
+      '<section class="dg" id="dg-themes"><h2>' + title.themes + '</h2><h3>Themes</h3><div class="dg-themes">' + themes + "</div>" +
+        '<h3>' + dp.emotionsTitle + '</h3><p>' + dp.emotionsLead + '</p><ol class="dg-journey">' + journey + "</ol></section>" +
+      '<section class="dg" id="dg-resources"><h2>' + title.resources + "</h2><p>" + dp.resourcesLead + '</p><ul class="dg-res">' + res + "</ul></section>" +
+      '<nav class="pager" aria-label="Continue"><a href="#summary"><small>← Back to</small><strong>Summary</strong></a><a class="next" href="#responses"><small>Review</small><strong>My responses</strong></a></nav>' +
+      "</div>";
+    main.querySelector(".deeper-toc").addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-target]");
+      if (!b) return;
+      var el = document.getElementById(b.getAttribute("data-target"));
+      if (el) el.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    });
+  }
+
+  /* ---------- photo credits ---------- */
+  function renderCredits() {
+    var rows = BOOK.credits.map(function (c) {
+      return "<li><strong>" + esc(c.where) + "</strong>: " + esc(c.desc) + " · " +
+        '<a href="' + esc(c.page) + '">View on Pixabay</a></li>';
+    }).join("");
+    main.innerHTML =
+      '<div class="page">' +
+      '<p class="eyebrow">Visual 1 Thessalonians</p><h1>Photo credits</h1>' +
+      '<p class="lede">All photographs come from <a href="https://pixabay.com">Pixabay</a> and are used under the Pixabay Content License. Attribution is not required, but we gladly thank the photographers.</p>' +
+      '<ul class="notes credits">' + rows + "</ul>" +
+      '<nav class="pager" aria-label="Continue"><a href="#home"><small>Back to</small><strong>Home</strong></a><a class="next" href="#ths-1"><small>Start reading</small><strong>1 Thessalonians 1</strong></a></nav>' +
+      "</div>";
+  }
+
+  /* ---------- install ---------- */
+  function renderInstall() {
+    main.innerHTML =
+      '<div class="page">' +
+      '<p class="eyebrow">Visual 1 Thessalonians app</p><h1>Install Visual 1 Thessalonians on your phone</h1>' +
+      '<p class="lede">' + (STANDALONE ? "You are using the installed app. Everything below is for setting it up on another device." : "Visual 1 Thessalonians installs from this web page. It gets its own icon, opens full screen, and works without an internet connection once installed.") + "</p>" +
+      '<h2 class="sub">iPhone or iPad</h2>' +
+      '<ol class="steps"><li>Open this page in <b>Safari</b>.</li><li>Tap the Share button ' + SHARE_ICON + " at the bottom of the screen (at the top on iPad).</li><li>Scroll down and tap <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>. Visual 1 Thessalonians now sits on your Home Screen with its own icon.</li></ol>" +
+      '<h2 class="sub">Android phone</h2>' +
+      '<ol class="steps"><li>Open this page in <b>Chrome</b>.</li><li>Tap the menu (three dots) and choose <b>Install app</b> or <b>Add to Home screen</b>.</li></ol>' +
+      '<h2 class="sub">Good to know</h2>' +
+      '<ul class="notes"><li>Open the app once while connected so it can store all ' + CH.length + ' chapters and ' + BOOK.stats.photos + " photographs. After that it works offline.</li>" +
+      "<li>Your responses and highlights are saved on the device where you make them. The installed app keeps its own, separate from Safari.</li>" +
+      "<li>Removing the app from your Home Screen also deletes its saved responses and highlights. Copy or share your responses from <a href=\"#responses\">My responses</a> first.</li></ul>" +
+      '<nav class="pager" aria-label="Continue"><a href="#home"><small>Back to</small><strong>Home</strong></a><a class="next" href="#ths-1"><small>Start reading</small><strong>1 Thessalonians 1</strong></a></nav>' +
+      "</div>";
+  }
+
+  /* ---------- highlights ---------- */
+  var HLKEY = "visual-1thessalonians.highlights.v1";
+  var HL = (function () { var d = readJSON(HLKEY); return Array.isArray(d.list) ? d.list : []; })();
+  var COLOR_NAME = { green: "light green", blue: "light blue" };
+  function saveHL() { return writeJSON(HLKEY, { list: HL }); }
+  function hlFor(n) { return HL.filter(function (h) { return h.ch === n; }); }
+  function findHL(id) { for (var i = 0; i < HL.length; i++) if (HL[i].id === id) return HL[i]; return null; }
+  function hlBlocks() { return Array.prototype.slice.call(main.querySelectorAll(".reader > p[id], .reader > .poem[id]")); }
+  function prefixLen(block, node, off) {
+    var r = document.createRange();
+    r.setStart(block, 0);
+    try { r.setEnd(node, off); } catch (e) { return 0; }
+    return r.toString().length;
+  }
+  // readable text of block[s, e) without verse numbers
+  function cleanText(block, s, e) {
+    var w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null), pos = 0, out = "", n, lastLine = null;
+    while ((n = w.nextNode())) {
+      var a = pos, b = pos + n.data.length; pos = b;
+      if (b <= s || a >= e) continue;
+      var line = n.parentNode.closest ? n.parentNode.closest(".l") : null;
+      if (line !== lastLine) { out += " "; lastLine = line; }
+      var piece = n.data.slice(Math.max(s, a) - a, Math.min(e, b) - a);
+      out += (n.parentNode.closest && n.parentNode.closest("sup.v")) ? " " : piece;
+    }
+    return out.replace(/\s+/g, " ").trim();
+  }
+  function part(block, s, e) { return { b: block.id, s: s, e: e, x: block.textContent.slice(s, e) }; }
+  // the current selection, cut into one piece per paragraph or poem
+  function selectionParts() {
+    if (!currentChapter) return null;
+    var sel = window.getSelection();
+    if (!sel || !sel.rangeCount || sel.isCollapsed) return null;
+    var r = sel.getRangeAt(0), parts = [];
+    hlBlocks().forEach(function (b) {
+      if (!r.intersectsNode(b)) return;
+      var t = b.textContent;
+      var s = b.contains(r.startContainer) ? prefixLen(b, r.startContainer, r.startOffset) : 0;
+      var e = b.contains(r.endContainer) ? prefixLen(b, r.endContainer, r.endOffset) : t.length;
+      while (s < e && /\s/.test(t.charAt(s))) s++;
+      while (e > s && /\s/.test(t.charAt(e - 1))) e--;
+      if (e > s) parts.push(part(b, s, e));
+    });
+    return parts.length ? parts : null;
+  }
+  function unwrapHL(root) {
+    root.querySelectorAll("mark.hl").forEach(function (m) {
+      var p = m.parentNode;
+      while (m.firstChild) p.insertBefore(m.firstChild, m);
+      p.removeChild(m);
+      p.normalize();
+    });
+  }
+  function wrapRange(block, s, e, h) {
+    var w = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null), nodes = [], n, pos = 0;
+    while ((n = w.nextNode())) nodes.push(n);
+    nodes.forEach(function (node) {
+      var a = pos, b = pos + node.data.length; pos = b;
+      if (b <= s || a >= e) return;
+      var from = Math.max(s, a) - a, to = Math.min(e, b) - a, mid = node;
+      if (from > 0) mid = node.splitText(from);
+      if (to - from < mid.data.length) mid.splitText(to - from);
+      var m = document.createElement("mark");
+      m.className = "hl"; m.setAttribute("data-hl", h.id); m.setAttribute("data-c", h.color);
+      mid.parentNode.insertBefore(m, mid); m.appendChild(mid);
+    });
+  }
+  function applyHL() {
+    var reader = main.querySelector(".reader");
+    if (!reader || !currentChapter) return;
+    unwrapHL(reader);
+    hlFor(currentChapter).forEach(function (h) {
+      h.parts.forEach(function (p) {
+        var b = document.getElementById(p.b);
+        if (!b || !reader.contains(b)) return;
+        var t = b.textContent, s = p.s, e = p.e;
+        if (t.slice(s, e) !== p.x) { var i = t.indexOf(p.x); if (i < 0 || !p.x) return; s = i; e = i + p.x.length; }
+        wrapRange(b, s, e, h);
+      });
+    });
+    renderHlTools();
+  }
+  // take the given ranges out of any existing highlights in this chapter
+  function cutOut(parts) {
+    var changed = false;
+    HL.forEach(function (h) {
+      if (h.ch !== currentChapter) return;
+      var out = [], hit = false;
+      h.parts.forEach(function (p) {
+        var q = null;
+        parts.forEach(function (x) { if (x.b === p.b && x.s < p.e && x.e > p.s) q = x; });
+        if (!q) { out.push(p); return; }
+        changed = hit = true;
+        var b = document.getElementById(p.b);
+        if (!b) return;
+        if (p.s < q.s) out.push(part(b, p.s, q.s));
+        if (p.e > q.e) out.push(part(b, q.e, p.e));
+      });
+      h.parts = out.filter(function (p) { return p.x.trim(); });
+      if (hit) h.txt = h.parts.map(function (p) { var b = document.getElementById(p.b); return b ? cleanText(b, p.s, p.e) : ""; }).join(" ");
+    });
+    HL = HL.filter(function (h) { return h.parts.length; });
+    return changed;
+  }
+  function overlapsAny(parts) {
+    return hlFor(currentChapter).some(function (h) {
+      return h.parts.some(function (p) { return parts.some(function (x) { return x.b === p.b && x.s < p.e && x.e > p.s; }); });
+    });
+  }
+  function addHL(parts, color) {
+    cutOut(parts);
+    HL.push({
+      id: "h" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+      ch: currentChapter, color: color, parts: parts, t: Date.now(),
+      txt: parts.map(function (p) { return cleanText(document.getElementById(p.b), p.s, p.e); }).join(" ")
+    });
+    saveHL(); applyHL();
+  }
+  function refreshView() {
+    if (currentChapter) applyHL();
+    else if (location.hash === "#responses") renderResponses();
+  }
+  function removeHL(list, message) {
+    if (!list.length) return;
+    var gone = list.slice();
+    HL = HL.filter(function (h) { return gone.indexOf(h) === -1; });
+    saveHL(); refreshView();
+    showToast(message, "Undo", function () { HL = HL.concat(gone); saveHL(); refreshView(); }, 7000);
+  }
+  function plural(n, w) { return n + " " + w + (n === 1 ? "" : "s"); }
+  function renderHlTools() {
+    var els = main.querySelectorAll(".hl-tools");
+    if (!els.length) return;
+    var here = hlFor(currentChapter).length, all = HL.length;
+    var html =
+      (all ? '<p class="hl-count">' + plural(here, "highlight") + " in 1 Thessalonians " + currentChapter + (all !== here ? " · " + all + " in all" : "") + "</p>" +
+        "<p>" + (here ? '<button type="button" class="linkbtn" data-hl-clear="chapter">Clear this chapter</button>' : "") +
+        '<button type="button" class="linkbtn" data-hl-clear="all">Clear all highlights</button></p>' : "") +
+      "<p>Select words in the text, then choose light green or light blue. Tap a highlight to change its color or remove it.</p>";
+    els.forEach(function (el) { el.innerHTML = (el.closest(".guide-mobile") ? "<h3>Highlights</h3>" : "") + html; });
+  }
+  function hlReviewHTML() {
+    var head = '<section class="hl-review" aria-labelledby="hl-h"><h2 class="sub" id="hl-h">My highlights</h2>';
+    if (!HL.length) return head + '<p class="empty">No highlights yet. In any chapter, select words in the Bible text and choose light green or light blue.</p></section>';
+    function key(h) { var p = h.parts[0]; return (+(/-b(\d+)$/.exec(p.b) || [0, 0])[1]) * 100000 + p.s; }
+    var body = CH.map(function (c) {
+      var hs = hlFor(c.num).sort(function (a, b) { return key(a) - key(b); });
+      if (!hs.length) return "";
+      return '<section class="group"><h2>1 Thessalonians ' + c.num + ' <a href="#ths-' + c.num + '">Open chapter</a></h2><ul class="hl-list">' +
+        hs.map(function (h) {
+          var t = h.txt || ""; if (t.length > 260) t = t.slice(0, 250).replace(/\s+\S*$/, "") + " …";
+          return '<li><span class="sw ' + h.color + '" role="img" aria-label="' + COLOR_NAME[h.color] + '"></span><p class="hl-text">' + esc(t) + "</p>" +
+            '<p class="hl-acts"><button type="button" class="linkbtn" data-ch="' + c.num + '" data-target="' + h.parts[0].b + '">Show in 1 Thessalonians ' + c.num + "</button>" +
+            '<button type="button" class="linkbtn" data-hl-del="' + h.id + '">Remove</button></p></li>';
+        }).join("") + "</ul></section>";
+    }).join("");
+    return head + '<div class="toolbar"><span class="note">' + plural(HL.length, "highlight") + ", saved on this device.</span>" +
+      '<button class="btn ghost" type="button" data-hl-clear="all">Clear all highlights</button></div>' + body + "</section>";
+  }
+  function maybeHlTip() {
+    if (prefs.hlTip || HL.length) return;
+    setTimeout(function () {
+      if (!currentChapter || prefs.hlTip || HL.length) return;
+      prefs.hlTip = true; writeJSON(PREF, prefs);
+      showToast("Tip: select words in the text to highlight them.", "Got it", function () {}, 9000);
+    }, 1800);
+  }
+
+  // the floating highlight bar
+  var hlbar = document.createElement("div");
+  hlbar.className = "hlbar"; hlbar.setAttribute("role", "toolbar"); hlbar.setAttribute("aria-label", "Highlight"); hlbar.hidden = true;
+  document.body.appendChild(hlbar);
+  var hlMode = null, pressing = false, selTimer = null;
+  function hideBar() { hlMode = null; hlbar.hidden = true; }
+  function barRect() {
+    if (!hlMode) return null;
+    if (hlMode.kind === "new") {
+      var sel = window.getSelection();
+      if (!sel || !sel.rangeCount || sel.isCollapsed) return hlMode.rect || null;
+      return sel.getRangeAt(0).getBoundingClientRect();
+    }
+    return hlMode.el && hlMode.el.isConnected ? hlMode.el.getBoundingClientRect() : null;
+  }
+  function placeBar() {
+    var r = barRect();
+    if (!r || r.bottom < 56 || r.top > window.innerHeight) { hlbar.hidden = true; return; }
+    hlbar.hidden = false;
+    var bw = hlbar.offsetWidth, bh = hlbar.offsetHeight, vw = document.documentElement.clientWidth;
+    var left = Math.max(8, Math.min(r.left + r.width / 2 - bw / 2, vw - bw - 8));
+    var top = r.bottom + 12;
+    if (top + bh > window.innerHeight - 10) top = Math.max(62, r.top - bh - 12);
+    hlbar.style.left = Math.round(left) + "px"; hlbar.style.top = Math.round(top) + "px";
+  }
+  function showBar() {
+    var b = '<button type="button" data-hl-color="green"><span class="sw green"></span>Green</button>' +
+            '<button type="button" data-hl-color="blue"><span class="sw blue"></span>Blue</button>';
+    if (hlMode.kind === "edit") {
+      var h = findHL(hlMode.id); if (!h) { hideBar(); return; }
+      b = b.replace('data-hl-color="' + h.color + '"', 'data-hl-color="' + h.color + '" aria-pressed="true"') +
+        '<span class="sep"></span><button type="button" data-hl-remove>Remove highlight</button>';
+    } else if (overlapsAny(hlMode.parts)) {
+      b += '<span class="sep"></span><button type="button" data-hl-erase>Clear</button>';
+    }
+    b = b.replace('data-hl-color="green"', 'data-hl-color="green" aria-label="Highlight in light green"')
+         .replace('data-hl-color="blue"', 'data-hl-color="blue" aria-label="Highlight in light blue"');
+    hlbar.innerHTML = b;
+    placeBar();
+  }
+  function checkSelection() {
+    var parts = selectionParts();
+    if (!parts) { if (hlMode && hlMode.kind === "new") hideBar(); return; }
+    var sel = window.getSelection();
+    hlMode = { kind: "new", parts: parts, rect: sel.getRangeAt(0).getBoundingClientRect() };
+    showBar();
+  }
+  document.addEventListener("selectionchange", function () {
+    if (pressing) return;
+    clearTimeout(selTimer);
+    selTimer = setTimeout(checkSelection, 220);
+  });
+  hlbar.addEventListener("pointerdown", function (e) { pressing = true; if (e.pointerType === "mouse") e.preventDefault(); });
+  hlbar.addEventListener("mousedown", function (e) { e.preventDefault(); });
+  document.addEventListener("pointerup", function () { setTimeout(function () { pressing = false; }, 400); }, true);
+  document.addEventListener("pointercancel", function () { pressing = false; }, true);
+  hlbar.addEventListener("click", function (e) {
+    var b = e.target.closest("button");
+    pressing = false;
+    if (!b || !hlMode) return;
+    var mode = hlMode, c = b.getAttribute("data-hl-color");
+    if (c) {
+      if (mode.kind === "new") { addHL(mode.parts, c); try { window.getSelection().removeAllRanges(); } catch (x) {} }
+      else { var h = findHL(mode.id); if (h) { h.color = c; saveHL(); applyHL(); } }
+      hideBar();
+    } else if (b.hasAttribute("data-hl-remove")) {
+      var g = findHL(mode.id); hideBar();
+      if (g) removeHL([g], "Highlight removed.");
+    } else if (b.hasAttribute("data-hl-erase")) {
+      var before = JSON.stringify(HL);
+      cutOut(mode.parts); saveHL(); applyHL();
+      try { window.getSelection().removeAllRanges(); } catch (x) {}
+      hideBar();
+      showToast("Highlight cleared from the selected words.", "Undo", function () { HL = JSON.parse(before); saveHL(); refreshView(); }, 7000);
+    }
+  });
+  // tap a highlight to change or remove it; clear buttons in the guide and on My responses
+  main.addEventListener("click", function (e) {
+    var m = e.target.closest && e.target.closest("mark.hl");
+    if (m) {
+      var sel = window.getSelection();
+      if (sel && !sel.isCollapsed) return;
+      hlMode = { kind: "edit", id: m.getAttribute("data-hl"), el: m };
+      showBar();
+      return;
+    }
+    var clr = e.target.closest && e.target.closest("[data-hl-clear]");
+    if (clr) {
+      var scope = clr.getAttribute("data-hl-clear");
+      var list = scope === "chapter" ? hlFor(currentChapter) : HL.slice();
+      removeHL(list, plural(list.length, "highlight") + " cleared" + (scope === "chapter" ? " from 1 Thessalonians " + currentChapter : "") + ".");
+      return;
+    }
+    var del = e.target.closest && e.target.closest("[data-hl-del]");
+    if (del) { var h = findHL(del.getAttribute("data-hl-del")); if (h) removeHL([h], "Highlight removed."); }
+  });
+  document.addEventListener("click", function (e) {
+    if (hlbar.hidden || !hlMode) return;
+    if (hlbar.contains(e.target) || (e.target.closest && e.target.closest("mark.hl"))) return;
+    var sel = window.getSelection();
+    if (hlMode.kind === "edit" || !sel || sel.isCollapsed) hideBar();
+  });
+  var barRAF = 0;
+  window.addEventListener("scroll", function () {
+    if (!hlMode) return;
+    if (barRAF) return;
+    barRAF = requestAnimationFrame(function () { barRAF = 0; if (hlMode) placeBar(); });
+  }, { passive: true });
+  window.addEventListener("resize", function () { if (hlMode) placeBar(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && hlMode) hideBar(); });
+
+  /* ---------- toast ---------- */
+  var toastTimer = null;
+  function showToast(text, label, onClick, ms) {
+    var t = document.getElementById("toast");
+    clearTimeout(toastTimer);
+    document.getElementById("toast-text").textContent = text;
+    var b = document.getElementById("toast-btn");
+    b.textContent = label; b.onclick = function () { clearTimeout(toastTimer); t.hidden = true; onClick(); };
+    t.hidden = false;
+    if (ms) toastTimer = setTimeout(function () { t.hidden = true; }, ms);
+  }
+
+  /* ---------- offline app (service worker) ---------- */
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol) && !IN_FRAME) {
+    var hadController = !!navigator.serviceWorker.controller, updating = false;
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (hadController && updating) location.reload();
+    });
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").then(function (reg) {
+        function offer(worker) {
+          showToast("A new version of Visual 1 Thessalonians is ready.", "Update", function () { updating = true; worker.postMessage("skipWaiting"); });
+        }
+        if (reg.waiting && hadController) offer(reg.waiting);
+        reg.addEventListener("updatefound", function () {
+          var nw = reg.installing; if (!nw) return;
+          nw.addEventListener("statechange", function () {
+            if (nw.state === "installed" && navigator.serviceWorker.controller) offer(nw);
+          });
+        });
+      }).catch(function () {});
+      if (navigator.storage && navigator.storage.persist) { navigator.storage.persist().catch(function () {}); }
+    });
+  }
+
+  // home-screen card, continue button (delegated, since views re-render)
+  main.addEventListener("click", function (e) {
+    if (e.target.closest("#install-dismiss")) {
+      prefs.hideInstall = true; writeJSON(PREF, prefs);
+      var c = document.getElementById("install-card"); if (c) c.remove();
+    }
+    if (e.target.closest("#continue-btn")) resume = true;
+  });
+
+  // keyboard: [ and ] for previous/next chapter when not typing
+  document.addEventListener("keydown", function (e) {
+    if (e.target.closest && e.target.closest("textarea, input")) return;
+    var m = /^#ths-(\d+)$/.exec(location.hash);
+    if (!m) return;
+    var n = +m[1];
+    if (e.key === "]" && n < CH.length) location.hash = "#ths-" + (n + 1);
+    if (e.key === "[" && n > 1) location.hash = "#ths-" + (n - 1);
+  });
+
+  route();
+})();
+</script>
+<script>/* brand-fit */(function () { var b = document.querySelector(".brand"); if (!b) return;
+  function fit() { b.classList.remove("fit1", "fit2", "fit3"); b.parentNode.classList.remove("tight"); if (b.scrollWidth > b.clientWidth + 1) { b.classList.add("fit1"); if (b.scrollWidth > b.clientWidth + 1) { b.classList.add("fit2"); if (b.scrollWidth > b.clientWidth + 1) { b.parentNode.classList.add("tight"); if (b.scrollWidth > b.clientWidth + 1) b.classList.add("fit3"); } } } }
+  fit(); addEventListener("resize", fit); addEventListener("hashchange", function () { setTimeout(fit, 0); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+  var bb = document.getElementById("back-btn"); if (bb && window.MutationObserver) new MutationObserver(fit).observe(bb, { attributes: true, attributeFilter: ["hidden"] });
+})();</script>
+</body>
+</html>
